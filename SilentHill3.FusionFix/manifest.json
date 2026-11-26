@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "SilentHill3.FusionFix",
- "version": "9.11.2026.2247",
+ "version": "25.11.2026.1211",
  "resolution": [
   1920,
   1080
@@ -28,6 +28,32 @@
   "CAMERA.FieldOfView.3.webp": "5e9b7e36b1c63a57",
   "CAMERA.FieldOfView.4.full.webp": "ca1868e5e9cc2cfb",
   "CAMERA.FieldOfView.4.webp": "b2f55644058a9a8a",
+  "GRAPHICS.AnisotropicFiltering.0.full.webp": "be7bb4aa0985ac02",
+  "GRAPHICS.AnisotropicFiltering.0.webp": "1cffc08141103228",
+  "GRAPHICS.AnisotropicFiltering.1.full.webp": "ed89d060939aa42e",
+  "GRAPHICS.AnisotropicFiltering.1.webp": "057e0dd548d1c0b8",
+  "GRAPHICS.AnisotropicFiltering.2.full.webp": "69f68cf442ed42c7",
+  "GRAPHICS.AnisotropicFiltering.2.webp": "c42266436f81c032",
+  "GRAPHICS.AnisotropicFiltering.3.full.webp": "2a6eb8a7a52140c6",
+  "GRAPHICS.AnisotropicFiltering.3.webp": "0cf7aef0542709f8",
+  "GRAPHICS.AnisotropicFiltering.4.full.webp": "7563f858fe406509",
+  "GRAPHICS.AnisotropicFiltering.4.webp": "71a7ce112998fbc9",
+  "GRAPHICS.FogComplexity.0.full.webp": "45c3ab499b406514",
+  "GRAPHICS.FogComplexity.0.webp": "3c720e56d3609524",
+  "GRAPHICS.FogComplexity.1.full.webp": "3287d3ef9e44319d",
+  "GRAPHICS.FogComplexity.1.webp": "4f267a25b63cfe1c",
+  "GRAPHICS.FogComplexity.2.full.webp": "1d5c4b8da6b4fec2",
+  "GRAPHICS.FogComplexity.2.webp": "c50938425f9c2637",
+  "GRAPHICS.FogComplexity.3.full.webp": "90070ad52721aa9d",
+  "GRAPHICS.FogComplexity.3.webp": "b3a5d31be601453d",
+  "GRAPHICS.ShadowResolution.0.full.webp": "a1dea21d9178e872",
+  "GRAPHICS.ShadowResolution.0.webp": "c41dd67db480d1d9",
+  "GRAPHICS.ShadowResolution.1.full.webp": "861b898778ca3618",
+  "GRAPHICS.ShadowResolution.1.webp": "cf7acac69b7dcc6f",
+  "GRAPHICS.StatusScreenRes.0.full.webp": "4957a3a704fbee8e",
+  "GRAPHICS.StatusScreenRes.0.webp": "c074f582cdd1ef72",
+  "GRAPHICS.StatusScreenRes.1.full.webp": "8917002da518b84b",
+  "GRAPHICS.StatusScreenRes.1.webp": "9dc5f6e43424b58d",
   "MAIN.CutsceneBorders.0.full.webp": "5612788e3180a557",
   "MAIN.CutsceneBorders.0.webp": "44672c7b76720d69",
   "MAIN.CutsceneBorders.1.full.webp": "8af05560440ab697",
@@ -46,6 +72,14 @@
   "MAIN.FOVFactor.3.webp": "6c943600e17e866c",
   "MAIN.FOVFactor.4.full.webp": "367477de164d939c",
   "MAIN.FOVFactor.4.webp": "5dc84cf114862a4a",
+  "MAIN.GamepadIcons.0.full.webp": "a0ab092be8f15501",
+  "MAIN.GamepadIcons.0.webp": "bf6b4a9492f52c81",
+  "MAIN.GamepadIcons.1.full.webp": "603ca9fd55181f5e",
+  "MAIN.GamepadIcons.1.webp": "b40f056e0384025d",
+  "MAIN.GamepadIcons.2.full.webp": "caa0e72e95b89dbc",
+  "MAIN.GamepadIcons.2.webp": "c82083d511f444c5",
+  "MAIN.GamepadIcons.3.full.webp": "cb136b2c61ae8811",
+  "MAIN.GamepadIcons.3.webp": "e7559f387806d49c",
   "MAIN.HudAspectRatioConstraint.0.full.webp": "711aec1ab9d3beb5",
   "MAIN.HudAspectRatioConstraint.0.webp": "51addb830a3c9533",
   "MAIN.HudAspectRatioConstraint.1.full.webp": "584417bc66e868a8",
@@ -253,6 +287,154 @@
     1080
    ],
    "version": "9.11.2026.2247"
+  },
+  "GRAPHICS.AnisotropicFiltering": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "2",
+    "4",
+    "8",
+    "16"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "2": 1,
+    "4": 2,
+    "8": 3,
+    "16": 4
+   },
+   "stills": [
+    "GRAPHICS.AnisotropicFiltering.0.webp",
+    "GRAPHICS.AnisotropicFiltering.1.webp",
+    "GRAPHICS.AnisotropicFiltering.2.webp",
+    "GRAPHICS.AnisotropicFiltering.3.webp",
+    "GRAPHICS.AnisotropicFiltering.4.webp"
+   ],
+   "full": [
+    "GRAPHICS.AnisotropicFiltering.0.full.webp",
+    "GRAPHICS.AnisotropicFiltering.1.full.webp",
+    "GRAPHICS.AnisotropicFiltering.2.full.webp",
+    "GRAPHICS.AnisotropicFiltering.3.full.webp",
+    "GRAPHICS.AnisotropicFiltering.4.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1211"
+  },
+  "GRAPHICS.FogComplexity": {
+   "kind": "int",
+   "values": [
+    "0",
+    "50",
+    "75",
+    "100"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "50": 1,
+    "75": 2,
+    "100": 3
+   },
+   "stills": [
+    "GRAPHICS.FogComplexity.0.webp",
+    "GRAPHICS.FogComplexity.1.webp",
+    "GRAPHICS.FogComplexity.2.webp",
+    "GRAPHICS.FogComplexity.3.webp"
+   ],
+   "full": [
+    "GRAPHICS.FogComplexity.0.full.webp",
+    "GRAPHICS.FogComplexity.1.full.webp",
+    "GRAPHICS.FogComplexity.2.full.webp",
+    "GRAPHICS.FogComplexity.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1211"
+  },
+  "GRAPHICS.StatusScreenRes": {
+   "kind": "int",
+   "values": [
+    "0",
+    "512"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "512": 1
+   },
+   "stills": [
+    "GRAPHICS.StatusScreenRes.0.webp",
+    "GRAPHICS.StatusScreenRes.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.StatusScreenRes.0.full.webp",
+    "GRAPHICS.StatusScreenRes.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1211"
+  },
+  "MAIN.GamepadIcons": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+   },
+   "stills": [
+    "MAIN.GamepadIcons.0.webp",
+    "MAIN.GamepadIcons.1.webp",
+    "MAIN.GamepadIcons.2.webp",
+    "MAIN.GamepadIcons.3.webp"
+   ],
+   "full": [
+    "MAIN.GamepadIcons.0.full.webp",
+    "MAIN.GamepadIcons.1.full.webp",
+    "MAIN.GamepadIcons.2.full.webp",
+    "MAIN.GamepadIcons.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1211"
+  },
+  "GRAPHICS.ShadowResolution": {
+   "kind": "int",
+   "values": [
+    "0",
+    "1024"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1024": 1
+   },
+   "stills": [
+    "GRAPHICS.ShadowResolution.0.webp",
+    "GRAPHICS.ShadowResolution.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.ShadowResolution.0.full.webp",
+    "GRAPHICS.ShadowResolution.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1211"
   }
  }
 }

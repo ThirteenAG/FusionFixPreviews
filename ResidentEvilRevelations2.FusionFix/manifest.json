@@ -1,13 +1,17 @@
 {
  "format": 1,
  "plugin": "ResidentEvilRevelations2.FusionFix",
- "version": "18.11.2026.620",
+ "version": "25.11.2026",
  "resolution": [
   1920,
-  1061
+  1080
  ],
  "fps": 30,
  "files": {
+  "MAIN.DisableFilmGrain.0.full.webp": "13a4fd3980f9aebf",
+  "MAIN.DisableFilmGrain.0.webp": "f8c94b94c1a72cac",
+  "MAIN.DisableFilmGrain.1.full.webp": "a286ae9c11e8a137",
+  "MAIN.DisableFilmGrain.1.webp": "0bbbbaab6b24a2e7",
   "MAIN.FOVFactor.0.full.webp": "6b72050d30888023",
   "MAIN.FOVFactor.0.webp": "2cc434edeb6f4b97",
   "MAIN.FOVFactor.1.full.webp": "8c49df6317387e60",
@@ -41,9 +45,69 @@
   "MAIN.HudAspectRatioConstraint.1.full.webp": "eea96def7b01f18e",
   "MAIN.HudAspectRatioConstraint.1.webp": "9c3670344c1db7a6",
   "MAIN.HudAspectRatioConstraint.2.full.webp": "d2f19e5cde7bb647",
-  "MAIN.HudAspectRatioConstraint.2.webp": "64c22b89fbaed1bb"
+  "MAIN.HudAspectRatioConstraint.2.webp": "64c22b89fbaed1bb",
+  "MAIN.SplitScreenLayout.0.full.webp": "dbea75d3fde7a978",
+  "MAIN.SplitScreenLayout.0.webp": "f08ebf01ec3aa6d6",
+  "MAIN.SplitScreenLayout.1.full.webp": "021ccd2ae169dee2",
+  "MAIN.SplitScreenLayout.1.webp": "c0b7ee557bdfc06b",
+  "MAIN.SplitScreenLayout.2.full.webp": "47cbde09df560414",
+  "MAIN.SplitScreenLayout.2.webp": "aa2ae7ca23fde7f2",
+  "MAIN.SplitScreenSwapTopBottom.0.full.webp": "fa35482e921e63e6",
+  "MAIN.SplitScreenSwapTopBottom.0.webp": "5d6e43ab0f55bf93",
+  "MAIN.SplitScreenSwapTopBottom.1.full.webp": "7c0e6dc2ef4ccfc5",
+  "MAIN.SplitScreenSwapTopBottom.1.webp": "cfe3476f098e7ce9"
  },
  "settings": {
+  "MAIN.SplitScreenLayout": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1",
+    "2"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   },
+   "stills": [
+    "MAIN.SplitScreenLayout.0.webp",
+    "MAIN.SplitScreenLayout.1.webp",
+    "MAIN.SplitScreenLayout.2.webp"
+   ],
+   "full": [
+    "MAIN.SplitScreenLayout.0.full.webp",
+    "MAIN.SplitScreenLayout.1.full.webp",
+    "MAIN.SplitScreenLayout.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ]
+  },
+  "MAIN.SplitScreenSwapTopBottom": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.SplitScreenSwapTopBottom.0.webp",
+    "MAIN.SplitScreenSwapTopBottom.1.webp"
+   ],
+   "full": [
+    "MAIN.SplitScreenSwapTopBottom.0.full.webp",
+    "MAIN.SplitScreenSwapTopBottom.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ]
+  },
   "MAIN.FOVFactor": {
    "kind": "float",
    "values": [
@@ -175,6 +239,30 @@
     1061
    ],
    "version": "18.11.2026.620"
+  },
+  "MAIN.DisableFilmGrain": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.DisableFilmGrain.0.webp",
+    "MAIN.DisableFilmGrain.1.webp"
+   ],
+   "full": [
+    "MAIN.DisableFilmGrain.0.full.webp",
+    "MAIN.DisableFilmGrain.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    810
+   ],
+   "version": "17.11.2026.2158"
   }
  }
 }

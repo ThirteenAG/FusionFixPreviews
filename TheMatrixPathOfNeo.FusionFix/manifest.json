@@ -1,0 +1,70 @@
+{
+ "format": 1,
+ "plugin": "TheMatrixPathOfNeo.FusionFix",
+ "version": "20.11.2026.0822",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "MAIN.FOVFactor.0.full.webp": "f5ed4d8c0c2eaf9a",
+  "MAIN.FOVFactor.0.webp": "4d55aae018a1d3f3",
+  "MAIN.FOVFactor.1.full.webp": "33feeb735c166767",
+  "MAIN.FOVFactor.1.webp": "e881063ae2e83430",
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "2b3e636cfb530589",
+  "MAIN.HudAspectRatioConstraint.0.webp": "0f564bab46a68064",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "6e7e41d1e4c7b59f",
+  "MAIN.HudAspectRatioConstraint.1.webp": "8ae0ecfaf08b01de"
+ },
+ "settings": {
+  "MAIN.FOVFactor": {
+   "kind": "float",
+   "values": [
+    "0.5",
+    "2.0"
+   ],
+   "frameOfValue": {
+    "0.5": 0,
+    "2.0": 1
+   },
+   "stills": [
+    "MAIN.FOVFactor.0.webp",
+    "MAIN.FOVFactor.1.webp"
+   ],
+   "full": [
+    "MAIN.FOVFactor.0.full.webp",
+    "MAIN.FOVFactor.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.0822"
+  },
+  "MAIN.HudAspectRatioConstraint": {
+   "kind": "string",
+   "values": [
+    "Auto",
+    "4:3"
+   ],
+   "frameOfValue": {
+    "Auto": 0,
+    "4:3": 1
+   },
+   "stills": [
+    "MAIN.HudAspectRatioConstraint.0.webp",
+    "MAIN.HudAspectRatioConstraint.1.webp"
+   ],
+   "full": [
+    "MAIN.HudAspectRatioConstraint.0.full.webp",
+    "MAIN.HudAspectRatioConstraint.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.0822"
+  }
+ }
+}

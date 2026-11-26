@@ -33,7 +33,11 @@
   "MAIN.HudScale.1.full.webp": "02e7a5bf176aff4e",
   "MAIN.HudScale.1.webp": "7cf7317471ce45a4",
   "MAIN.HudScale.2.full.webp": "b1518bf39ecc34f2",
-  "MAIN.HudScale.2.webp": "f9439b29a0d3ed57"
+  "MAIN.HudScale.2.webp": "f9439b29a0d3ed57",
+  "MAIN.SplitScreenSideBySide.0.full.webp": "aea432074b47804c",
+  "MAIN.SplitScreenSideBySide.0.webp": "583176c961d9743d",
+  "MAIN.SplitScreenSideBySide.1.full.webp": "eea688d7ebebf5c4",
+  "MAIN.SplitScreenSideBySide.1.webp": "c2a69264a7545672"
  },
  "settings": {
   "MAIN.FOVFactor": {
@@ -145,6 +149,30 @@
     "MAIN.ForceAspectRatio.0.full.webp",
     "MAIN.ForceAspectRatio.1.full.webp",
     "MAIN.ForceAspectRatio.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "1.0"
+  },
+  "MAIN.SplitScreenSideBySide": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.SplitScreenSideBySide.0.webp",
+    "MAIN.SplitScreenSideBySide.1.webp"
+   ],
+   "full": [
+    "MAIN.SplitScreenSideBySide.0.full.webp",
+    "MAIN.SplitScreenSideBySide.1.full.webp"
    ],
    "resolution": [
     1920,

@@ -1,13 +1,17 @@
 {
  "format": 1,
  "plugin": "KnightRider.FusionFix",
- "version": "5.11.2026.1227",
+ "version": "20.11.2026.822",
  "resolution": [
-  3840,
-  2160
+  1920,
+  1080
  ],
  "fps": 30,
  "files": {
+  "MAIN.CutsceneBorders.0.full.webp": "dc81d7e180aecb64",
+  "MAIN.CutsceneBorders.0.webp": "6efc80f558aa2790",
+  "MAIN.CutsceneBorders.1.full.webp": "bd7fb8a796d448cc",
+  "MAIN.CutsceneBorders.1.webp": "223f9a7196304bdd",
   "MAIN.FOVFactor.0.full.webp": "dc2d7b6d1f7853a3",
   "MAIN.FOVFactor.0.webp": "121914da1266c27e",
   "MAIN.FOVFactor.1.full.webp": "0e98f546232cf956",
@@ -65,6 +69,30 @@
     1080
    ],
    "version": "5.11.2026.1227"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "3": 1
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.822"
   }
  }
 }

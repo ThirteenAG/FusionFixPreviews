@@ -1,0 +1,104 @@
+{
+ "format": 1,
+ "plugin": "HiddenandDangerous2.FusionFix",
+ "version": "20.11.2026.822",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "MAIN.FMVWidescreenMode.0.full.webp": "d00ad2c61682a40e",
+  "MAIN.FMVWidescreenMode.0.webp": "70bd277672ccf04b",
+  "MAIN.FMVWidescreenMode.1.full.webp": "7c90c1e7b140c7ba",
+  "MAIN.FMVWidescreenMode.1.webp": "dda16e5d183d36e3",
+  "MAIN.FOVFactor.0.full.webp": "eb0b351e4fd0e155",
+  "MAIN.FOVFactor.0.webp": "a89d02ff4dc990c4",
+  "MAIN.FOVFactor.1.full.webp": "29b5802018306414",
+  "MAIN.FOVFactor.1.webp": "a5948e844eff267b",
+  "MAIN.FOVFactor.2.full.webp": "40be5ff36a102572",
+  "MAIN.FOVFactor.2.webp": "0351e04dae27f52d",
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "7c1478c266545386",
+  "MAIN.HudAspectRatioConstraint.0.webp": "c59a7be3b33106ba",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "1b84fc63b5647250",
+  "MAIN.HudAspectRatioConstraint.1.webp": "5600eb65235cbd5d"
+ },
+ "settings": {
+  "MAIN.HudAspectRatioConstraint": {
+   "kind": "string",
+   "values": [
+    "Auto",
+    "4:3"
+   ],
+   "frameOfValue": {
+    "Auto": 0,
+    "4:3": 1
+   },
+   "stills": [
+    "MAIN.HudAspectRatioConstraint.0.webp",
+    "MAIN.HudAspectRatioConstraint.1.webp"
+   ],
+   "full": [
+    "MAIN.HudAspectRatioConstraint.0.full.webp",
+    "MAIN.HudAspectRatioConstraint.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.822"
+  },
+  "MAIN.FOVFactor": {
+   "kind": "float",
+   "values": [
+    "0.5",
+    "1.0",
+    "2.0"
+   ],
+   "frameOfValue": {
+    "0.5": 0,
+    "1.0": 1,
+    "2.0": 2
+   },
+   "stills": [
+    "MAIN.FOVFactor.0.webp",
+    "MAIN.FOVFactor.1.webp",
+    "MAIN.FOVFactor.2.webp"
+   ],
+   "full": [
+    "MAIN.FOVFactor.0.full.webp",
+    "MAIN.FOVFactor.1.full.webp",
+    "MAIN.FOVFactor.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.822"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.822"
+  }
+ }
+}

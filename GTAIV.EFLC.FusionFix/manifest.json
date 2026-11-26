@@ -1,10 +1,10 @@
 {
  "format": 1,
  "plugin": "GTAIV.EFLC.FusionFix",
- "version": "18.11.2026.1906",
+ "version": "24.11.2026.0153-e39eee1e",
  "resolution": [
   1920,
-  1080
+  810
  ],
  "fps": 30,
  "files": {
@@ -28,6 +28,12 @@
   "MAIN.Definition.0.webp": "c23766f806bf836f",
   "MAIN.Definition.1.full.webp": "103de7a2ab6631f4",
   "MAIN.Definition.1.webp": "3a7341fb6bf55bc4",
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "1b33a7118c9dba51",
+  "MAIN.HudAspectRatioConstraint.0.webp": "a37b864a2f0c5e43",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "d8eeb3d3c17039bc",
+  "MAIN.HudAspectRatioConstraint.1.webp": "435d215d00e1a26a",
+  "MAIN.HudAspectRatioConstraint.2.full.webp": "5e00d3e664f2812a",
+  "MAIN.HudAspectRatioConstraint.2.webp": "dc2a861634934103",
   "MISC.AmbientOcclusion.0.full.webp": "cb6c311c112c26db",
   "MISC.AmbientOcclusion.0.webp": "ca21face88fe30db",
   "MISC.AmbientOcclusion.1.full.webp": "f1bf81828590e629",
@@ -1268,6 +1274,34 @@
     1080
    ],
    "version": "18.11.2026.1906"
+  },
+  "MAIN.HudAspectRatioConstraint": {
+   "kind": "choice",
+   "values": [
+    "Auto",
+    "16:9",
+    "4:3"
+   ],
+   "frameOfValue": {
+    "Auto": 0,
+    "16:9": 1,
+    "4:3": 2
+   },
+   "stills": [
+    "MAIN.HudAspectRatioConstraint.0.webp",
+    "MAIN.HudAspectRatioConstraint.1.webp",
+    "MAIN.HudAspectRatioConstraint.2.webp"
+   ],
+   "full": [
+    "MAIN.HudAspectRatioConstraint.0.full.webp",
+    "MAIN.HudAspectRatioConstraint.1.full.webp",
+    "MAIN.HudAspectRatioConstraint.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    810
+   ],
+   "version": "24.11.2026.0153-e39eee1e"
   }
  }
 }

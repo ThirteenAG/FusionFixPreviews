@@ -1,13 +1,21 @@
 {
  "format": 1,
  "plugin": "ResidentEvil6.FusionFix",
- "version": "18.11.2026.620",
+ "version": "25.11.2026",
  "resolution": [
   1920,
   1080
  ],
  "fps": 30,
  "files": {
+  "MAIN.CutsceneBorders.0.full.webp": "e3e4bfe13dce214c",
+  "MAIN.CutsceneBorders.0.webp": "7efad2e5fd88ba32",
+  "MAIN.CutsceneBorders.1.full.webp": "e3e4bfe13dce214c",
+  "MAIN.CutsceneBorders.1.webp": "7efad2e5fd88ba32",
+  "MAIN.CutsceneBorders.2.full.webp": "e3e4bfe13dce214c",
+  "MAIN.CutsceneBorders.2.webp": "7efad2e5fd88ba32",
+  "MAIN.CutsceneBorders.3.full.webp": "e3e4bfe13dce214c",
+  "MAIN.CutsceneBorders.3.webp": "7efad2e5fd88ba32",
   "MAIN.DisableObjectiveIndicator.0.full.webp": "85625e432a329032",
   "MAIN.DisableObjectiveIndicator.0.webp": "a33a126fa794ca9a",
   "MAIN.DisableObjectiveIndicator.1.full.webp": "d3919ae01864c285",
@@ -19,9 +27,67 @@
   "MAIN.GamepadIcons.2.full.webp": "25142ee303d3fdb1",
   "MAIN.GamepadIcons.2.webp": "84009ee8f63d1e6e",
   "MAIN.GamepadIcons.3.full.webp": "6c77a6071c7791ce",
-  "MAIN.GamepadIcons.3.webp": "6ad3bb02f32542b0"
+  "MAIN.GamepadIcons.3.webp": "6ad3bb02f32542b0",
+  "MAIN.SplitScreenLayout.0.full.webp": "849eb0542f57b4f9",
+  "MAIN.SplitScreenLayout.0.webp": "fce9e8a9f65c433c",
+  "MAIN.SplitScreenLayout.1.full.webp": "24e5e1d039b04bb0",
+  "MAIN.SplitScreenLayout.1.webp": "fd4a52eb107ff2a2"
  },
  "settings": {
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp",
+    "MAIN.CutsceneBorders.2.webp",
+    "MAIN.CutsceneBorders.3.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp",
+    "MAIN.CutsceneBorders.2.full.webp",
+    "MAIN.CutsceneBorders.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ]
+  },
+  "MAIN.SplitScreenLayout": {
+   "kind": "choice",
+   "values": [
+    "1",
+    "2"
+   ],
+   "frameOfValue": {
+    "1": 0,
+    "2": 1
+   },
+   "stills": [
+    "MAIN.SplitScreenLayout.0.webp",
+    "MAIN.SplitScreenLayout.1.webp"
+   ],
+   "full": [
+    "MAIN.SplitScreenLayout.0.full.webp",
+    "MAIN.SplitScreenLayout.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ]
+  },
   "MAIN.DisableObjectiveIndicator": {
    "kind": "bool",
    "values": [

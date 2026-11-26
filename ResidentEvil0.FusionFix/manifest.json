@@ -1,13 +1,29 @@
 {
  "format": 1,
  "plugin": "ResidentEvil0.FusionFix",
- "version": "17.11.2026.1531",
+ "version": "25.11.2026.2000",
  "resolution": [
   1920,
-  1061
+  1080
  ],
  "fps": 30,
  "files": {
+  "MAIN.DisableColorCorrection.0.full.webp": "8a0f1d47f010f969",
+  "MAIN.DisableColorCorrection.0.webp": "0df09db3b934644b",
+  "MAIN.DisableColorCorrection.1.full.webp": "4f1f40261c7fd878",
+  "MAIN.DisableColorCorrection.1.webp": "8199b33200e6a8c8",
+  "MAIN.DisableFilmGrain.0.full.webp": "8a0f1d47f010f969",
+  "MAIN.DisableFilmGrain.0.webp": "0df09db3b934644b",
+  "MAIN.DisableFilmGrain.1.full.webp": "e119d48f1eb4084e",
+  "MAIN.DisableFilmGrain.1.webp": "ccf57685cd1daa56",
+  "MAIN.DisableFog.0.full.webp": "01d639cc3da218aa",
+  "MAIN.DisableFog.0.webp": "2c1451cf9ecdf693",
+  "MAIN.DisableFog.1.full.webp": "24820286922f1a0a",
+  "MAIN.DisableFog.1.webp": "78043c057f9c1fdf",
+  "MAIN.FMVWidescreenMode.0.full.webp": "add55764cc3c7317",
+  "MAIN.FMVWidescreenMode.0.webp": "c565be66723e434a",
+  "MAIN.FMVWidescreenMode.1.full.webp": "bfdac9881758d344",
+  "MAIN.FMVWidescreenMode.1.webp": "4984baa13b80afd9",
   "MAIN.GamepadIcons.0.full.webp": "4689d6624328e329",
   "MAIN.GamepadIcons.0.webp": "2e62c51f12195a93",
   "MAIN.GamepadIcons.1.full.webp": "4689d6624328e329",
@@ -49,6 +65,102 @@
     1061
    ],
    "version": "17.11.2026.1531"
+  },
+  "MAIN.DisableFog": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.DisableFog.0.webp",
+    "MAIN.DisableFog.1.webp"
+   ],
+   "full": [
+    "MAIN.DisableFog.0.full.webp",
+    "MAIN.DisableFog.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "17.11.2026.1531"
+  },
+  "MAIN.DisableColorCorrection": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.DisableColorCorrection.0.webp",
+    "MAIN.DisableColorCorrection.1.webp"
+   ],
+   "full": [
+    "MAIN.DisableColorCorrection.0.full.webp",
+    "MAIN.DisableColorCorrection.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "23.11.2026.47"
+  },
+  "MAIN.DisableFilmGrain": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.DisableFilmGrain.0.webp",
+    "MAIN.DisableFilmGrain.1.webp"
+   ],
+   "full": [
+    "MAIN.DisableFilmGrain.0.full.webp",
+    "MAIN.DisableFilmGrain.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "23.11.2026.47"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2000"
   }
  }
 }

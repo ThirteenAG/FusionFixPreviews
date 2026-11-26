@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "ResidentEvil.FusionFix",
- "version": "17.11.2026.1531",
+ "version": "25.11.2026.1930",
  "resolution": [
   1920,
   1080
@@ -12,14 +12,18 @@
   "MAIN.DisableColorCorrection.0.webp": "7bf6d20dfa4446a5",
   "MAIN.DisableColorCorrection.1.full.webp": "6ac609eabb5e14f1",
   "MAIN.DisableColorCorrection.1.webp": "8838f6fc54c0cf67",
+  "MAIN.DisableFilmGrain.0.full.webp": "734f2ef36b651ac2",
+  "MAIN.DisableFilmGrain.0.webp": "d2e0a58208722001",
+  "MAIN.DisableFilmGrain.1.full.webp": "5c62e0a846fbc299",
+  "MAIN.DisableFilmGrain.1.webp": "3e7c7bb2801df87e",
   "MAIN.DisableFog.0.full.webp": "2a6d23c0fabce413",
   "MAIN.DisableFog.0.webp": "f2e2a9737f883c4b",
   "MAIN.DisableFog.1.full.webp": "97afdc33c282422d",
   "MAIN.DisableFog.1.webp": "9952835482c7b8c6",
-  "MAIN.DisableNoise.0.full.webp": "734f2ef36b651ac2",
-  "MAIN.DisableNoise.0.webp": "d2e0a58208722001",
-  "MAIN.DisableNoise.1.full.webp": "5c62e0a846fbc299",
-  "MAIN.DisableNoise.1.webp": "3e7c7bb2801df87e",
+  "MAIN.FMVWidescreenMode.0.full.webp": "6da30bc9c046cd85",
+  "MAIN.FMVWidescreenMode.0.webp": "1a2b3cbd5b24264e",
+  "MAIN.FMVWidescreenMode.1.full.webp": "9044ebdb14a57916",
+  "MAIN.FMVWidescreenMode.1.webp": "dce7a5fc14d943d9",
   "MAIN.GamepadIcons.0.full.webp": "9bd6c42fd768b3a9",
   "MAIN.GamepadIcons.0.webp": "b66f69451b89752b",
   "MAIN.GamepadIcons.1.full.webp": "bdaf13532f648b16",
@@ -30,7 +34,7 @@
   "MAIN.GamepadIcons.3.webp": "077a303da1264013"
  },
  "settings": {
-  "MAIN.DisableNoise": {
+  "MAIN.DisableFilmGrain": {
    "kind": "bool",
    "values": [
     "0",
@@ -41,12 +45,12 @@
     "1": 1
    },
    "stills": [
-    "MAIN.DisableNoise.0.webp",
-    "MAIN.DisableNoise.1.webp"
+    "MAIN.DisableFilmGrain.0.webp",
+    "MAIN.DisableFilmGrain.1.webp"
    ],
    "full": [
-    "MAIN.DisableNoise.0.full.webp",
-    "MAIN.DisableNoise.1.full.webp"
+    "MAIN.DisableFilmGrain.0.full.webp",
+    "MAIN.DisableFilmGrain.1.full.webp"
    ],
    "resolution": [
     1920,
@@ -133,6 +137,30 @@
     1080
    ],
    "version": "17.11.2026.1531"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1930"
   }
  }
 }

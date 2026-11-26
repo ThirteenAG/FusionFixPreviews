@@ -1,10 +1,10 @@
 {
  "format": 1,
  "plugin": "ThePunisher.FusionFix",
- "version": "28.10.2026.2150",
+ "version": "25.11.2026.1211",
  "resolution": [
-  2560,
-  1080
+  1920,
+  540
  ],
  "fps": 30,
  "files": {
@@ -16,6 +16,10 @@
   "MAIN.CutsceneBorders.2.webp": "91c0ed6a0ec75a9e",
   "MAIN.CutsceneBorders.3.full.webp": "e32f9c47e48bc9d6",
   "MAIN.CutsceneBorders.3.webp": "d066c71c22ebaf68",
+  "MAIN.FMVWidescreenMode.0.full.webp": "fdf4ee38da17a706",
+  "MAIN.FMVWidescreenMode.0.webp": "a5fe900bdaa10ac5",
+  "MAIN.FMVWidescreenMode.1.full.webp": "4811aeb533faf419",
+  "MAIN.FMVWidescreenMode.1.webp": "c3443c135435d2b1",
   "MAIN.FOVFactor.0.full.webp": "c69a96010636d11f",
   "MAIN.FOVFactor.0.webp": "01e8424cc510f22a",
   "MAIN.FOVFactor.1.full.webp": "db406e95f52533a9",
@@ -135,6 +139,30 @@
     1080
    ],
    "version": "28.10.2026.2150"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "int",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ],
+   "version": "25.11.2026.1211"
   }
  }
 }

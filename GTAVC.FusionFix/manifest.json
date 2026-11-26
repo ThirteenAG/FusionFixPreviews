@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "GTAVC.FusionFix",
- "version": "18.11.2026.817",
+ "version": "25.11.2026.1211",
  "resolution": [
   1920,
   1080
@@ -38,8 +38,6 @@
   "MAIN.CutsceneBorders.2.webp": "509b4c079bf2bb7f",
   "MAIN.CutsceneBorders.3.full.webp": "600e3bc13bf0e0ed",
   "MAIN.CutsceneBorders.3.webp": "7c5e0f74df67ea68",
-  "MAIN.FMVWidescreenMode.0.webp": "5cc435c04fb75307",
-  "MAIN.FMVWidescreenMode.1.webp": "56f42bdd331039e7",
   "MAIN.FOVFactor.0.full.webp": "1a44577ba3a96f75",
   "MAIN.FOVFactor.0.webp": "1d4bb45084d7ebd2",
   "MAIN.FOVFactor.1.full.webp": "bd579a64d46c413e",
@@ -137,6 +135,10 @@
   "MAIN.SubtitlesScale.3.webp": "73357ba2b51708ee",
   "MAIN.SubtitlesScale.4.full.webp": "21cc5c75e7e8789a",
   "MAIN.SubtitlesScale.4.webp": "1d04a94bd3018abc",
+  "MISC.CarSpeedDependantFOV.0.full.webp": "7a73b9065a156a9b",
+  "MISC.CarSpeedDependantFOV.0.webp": "0fe6ae0c05b4706f",
+  "MISC.CarSpeedDependantFOV.1.full.webp": "ba288f7eb4827ae6",
+  "MISC.CarSpeedDependantFOV.1.webp": "3ee6e34c9332c7bb",
   "MISC.HQRadarDisc.0.full.webp": "1dcb0d9159d0ebac",
   "MISC.HQRadarDisc.0.webp": "ec080fb026f97ef4",
   "MISC.HQRadarDisc.1.full.webp": "cd5eb3b0e91b6088",
@@ -146,33 +148,13 @@
   "MISC.ReplaceTextShadowWithOutline.1.full.webp": "1ecffb254510a430",
   "MISC.ReplaceTextShadowWithOutline.1.webp": "c1d3f721155ba561",
   "MISC.ReplaceTextShadowWithOutline.2.full.webp": "bdce87f22a632c3c",
-  "MISC.ReplaceTextShadowWithOutline.2.webp": "43822540ec866582"
+  "MISC.ReplaceTextShadowWithOutline.2.webp": "43822540ec866582",
+  "MISC.VCSCamShake.0.full.webp": "80c99ae47066f01b",
+  "MISC.VCSCamShake.0.webp": "b0fb03b6e3c43687",
+  "MISC.VCSCamShake.1.full.webp": "27ba10a5db4deaa0",
+  "MISC.VCSCamShake.1.webp": "44ad4c410c7f37d8"
  },
  "settings": {
-  "MAIN.FMVWidescreenMode": {
-   "kind": "choice",
-   "values": [
-    "0",
-    "1"
-   ],
-   "frameOfValue": {
-    "0": 0,
-    "1": 1
-   },
-   "stills": [
-    "MAIN.FMVWidescreenMode.0.webp",
-    "MAIN.FMVWidescreenMode.1.webp"
-   ],
-   "full": [
-    "MAIN.FMVWidescreenMode.0.webp",
-    "MAIN.FMVWidescreenMode.1.webp"
-   ],
-   "resolution": [
-    3840,
-    2160
-   ],
-   "version": "26.10.2026.1144"
-  },
   "MAIN.HudHeightScale": {
    "kind": "float",
    "values": [
@@ -800,6 +782,54 @@
     1080
    ],
    "version": "18.11.2026.817"
+  },
+  "MISC.CarSpeedDependantFOV": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MISC.CarSpeedDependantFOV.0.webp",
+    "MISC.CarSpeedDependantFOV.1.webp"
+   ],
+   "full": [
+    "MISC.CarSpeedDependantFOV.0.full.webp",
+    "MISC.CarSpeedDependantFOV.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1211"
+  },
+  "MISC.VCSCamShake": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MISC.VCSCamShake.0.webp",
+    "MISC.VCSCamShake.1.webp"
+   ],
+   "full": [
+    "MISC.VCSCamShake.0.full.webp",
+    "MISC.VCSCamShake.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1211"
   }
  }
 }

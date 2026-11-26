@@ -1,10 +1,10 @@
 {
  "format": 1,
  "plugin": "NFSMostWanted.FusionFix",
- "version": "18.11.2026.228",
+ "version": "23.11.2026.0047-f26357ec",
  "resolution": [
   1920,
-  1080
+  810
  ],
  "fps": 30,
  "files": {
@@ -28,6 +28,10 @@
   "GRAPHICS.Scaling.1.webp": "58db1fdec2b551f5",
   "GRAPHICS.Scaling.2.full.webp": "8113b8aadc70efe5",
   "GRAPHICS.Scaling.2.webp": "f1b9716921853f27",
+  "MAIN.CutsceneBorders.0.full.webp": "09a6053670b20875",
+  "MAIN.CutsceneBorders.0.webp": "7212409bfe1273ff",
+  "MAIN.CutsceneBorders.1.full.webp": "3a1646a43e5dd049",
+  "MAIN.CutsceneBorders.1.webp": "3bacc82ef1be96d8",
   "MAIN.FMVWidescreenMode.0.full.webp": "40deed23a7140d01",
   "MAIN.FMVWidescreenMode.0.webp": "7320c2d37dbf3d11",
   "MAIN.FMVWidescreenMode.1.full.webp": "6a560f5983e4651f",
@@ -315,6 +319,30 @@
     1080
    ],
    "version": "18.11.2026.228"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "3": 1
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    810
+   ],
+   "version": "23.11.2026.0047-f26357ec"
   }
  }
 }

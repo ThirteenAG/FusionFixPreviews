@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "FarCry.FusionFix",
- "version": "9.11.2026.2247",
+ "version": "20.11.2026.0822",
  "resolution": [
   1920,
   1080
@@ -12,6 +12,18 @@
   "GRAPHICS.AntiAliasing.0.webp": "7181951337070467",
   "GRAPHICS.AntiAliasing.1.full.webp": "4f200e5d50da02b3",
   "GRAPHICS.AntiAliasing.1.webp": "584f4030886d39c7",
+  "GRAPHICS.ConsoleGamma.0.full.webp": "9c5733aa5956ad4c",
+  "GRAPHICS.ConsoleGamma.0.webp": "be7f8f0f4381ef84",
+  "GRAPHICS.ConsoleGamma.1.full.webp": "31b493a813f349aa",
+  "GRAPHICS.ConsoleGamma.1.webp": "f14d3486efa1d6e3",
+  "MAIN.CutsceneBorders.0.full.webp": "1d18905c1f5f6cde",
+  "MAIN.CutsceneBorders.0.webp": "445c00b791441294",
+  "MAIN.CutsceneBorders.1.full.webp": "7c29272847457573",
+  "MAIN.CutsceneBorders.1.webp": "18ac333ee2ad181e",
+  "MAIN.FMVWidescreenMode.0.full.webp": "75bb27c3610c453d",
+  "MAIN.FMVWidescreenMode.0.webp": "9b7f0f28f61b8c9a",
+  "MAIN.FMVWidescreenMode.1.full.webp": "57bf08b227a28939",
+  "MAIN.FMVWidescreenMode.1.webp": "fe17e35b4d99622a",
   "MAIN.FOVFactor.0.full.webp": "f641fe6af83fe129",
   "MAIN.FOVFactor.0.webp": "f548cd9474710a35",
   "MAIN.FOVFactor.1.full.webp": "5e9dd931b6c7c77e",
@@ -27,11 +39,7 @@
   "MAIN.HudAspectRatioConstraint.1.full.webp": "dd03d8c575171a01",
   "MAIN.HudAspectRatioConstraint.1.webp": "f3c0977109696cf7",
   "MAIN.HudAspectRatioConstraint.2.full.webp": "ad9a9adc2f926254",
-  "MAIN.HudAspectRatioConstraint.2.webp": "51397309911b1de4",
-  "GRAPHICS.ConsoleGamma.0.full.webp": "9c5733aa5956ad4c",
-  "GRAPHICS.ConsoleGamma.0.webp": "be7f8f0f4381ef84",
-  "GRAPHICS.ConsoleGamma.1.full.webp": "31b493a813f349aa",
-  "GRAPHICS.ConsoleGamma.1.webp": "f14d3486efa1d6e3"
+  "MAIN.HudAspectRatioConstraint.2.webp": "51397309911b1de4"
  },
  "settings": {
   "MAIN.HudAspectRatioConstraint": {
@@ -145,6 +153,54 @@
     1080
    ],
    "version": "9.11.2026.2247"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.0822"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "3": 1
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.0822"
   }
  }
 }

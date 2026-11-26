@@ -1,10 +1,10 @@
 {
  "format": 1,
  "plugin": "SilentHill4.FusionFix",
- "version": "28.10.2026.1227",
+ "version": "23.11.2026.0047-f26357ec",
  "resolution": [
-  1280,
-  360
+  1920,
+  1080
  ],
  "fps": 30,
  "files": {
@@ -18,6 +18,12 @@
   "MAIN.FOVFactor.3.webp": "7ca0c9fe1c1be910",
   "MAIN.FOVFactor.4.full.webp": "9df2fb5e0caae347",
   "MAIN.FOVFactor.4.webp": "ef9860f578eda928",
+  "MAIN.GamepadIcons.0.full.webp": "229221ee1892bca9",
+  "MAIN.GamepadIcons.0.webp": "94710d1a1e15c321",
+  "MAIN.GamepadIcons.1.full.webp": "e0489627ac193b41",
+  "MAIN.GamepadIcons.1.webp": "c398100166abcb1a",
+  "MAIN.GamepadIcons.2.full.webp": "ef66ff374b0dc929",
+  "MAIN.GamepadIcons.2.webp": "6408f0b2b127e67c",
   "MAIN.HudAspectRatioConstraint.0.full.webp": "3cce07da5b78569f",
   "MAIN.HudAspectRatioConstraint.0.webp": "d155e9dac24f234a",
   "MAIN.HudAspectRatioConstraint.1.full.webp": "638259be66f03a02",
@@ -101,6 +107,34 @@
     360
    ],
    "version": "28.10.2026.1227"
+  },
+  "MAIN.GamepadIcons": {
+   "kind": "choice",
+   "values": [
+    "1",
+    "2",
+    "3"
+   ],
+   "frameOfValue": {
+    "1": 0,
+    "2": 1,
+    "3": 2
+   },
+   "stills": [
+    "MAIN.GamepadIcons.0.webp",
+    "MAIN.GamepadIcons.1.webp",
+    "MAIN.GamepadIcons.2.webp"
+   ],
+   "full": [
+    "MAIN.GamepadIcons.0.full.webp",
+    "MAIN.GamepadIcons.1.full.webp",
+    "MAIN.GamepadIcons.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "23.11.2026.0047-f26357ec"
   }
  }
 }

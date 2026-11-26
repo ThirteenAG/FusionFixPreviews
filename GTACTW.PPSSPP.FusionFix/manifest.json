@@ -1,10 +1,10 @@
 {
  "format": 1,
  "plugin": "GTACTW.PPSSPP.FusionFix",
- "version": "2.0",
+ "version": "1.0",
  "resolution": [
-  3802,
-  1853
+  1920,
+  1080
  ],
  "fps": 30,
  "files": {
@@ -22,6 +22,12 @@
   "MAIN.ForceAspectRatio.2.webp": "37be48d24aa758a1",
   "MAIN.ForceAspectRatio.3.full.webp": "9f7d57a59fd166f3",
   "MAIN.ForceAspectRatio.3.webp": "7dd57c9cd3bf6f25",
+  "MAIN.GamepadIcons.0.full.webp": "de242341d792abf1",
+  "MAIN.GamepadIcons.0.webp": "3b880149133ba66e",
+  "MAIN.GamepadIcons.1.full.webp": "fbd2d85fd1399a5d",
+  "MAIN.GamepadIcons.1.webp": "1789815da2449854",
+  "MAIN.GamepadIcons.2.full.webp": "f3cb2fe114734753",
+  "MAIN.GamepadIcons.2.webp": "1150bebe325e24e6",
   "MAIN.HudAspectRatioConstraint.0.full.webp": "5cfaf8551f8f3f10",
   "MAIN.HudAspectRatioConstraint.0.webp": "06d472432028109c",
   "MAIN.HudAspectRatioConstraint.1.full.webp": "dbdb7c8b5820e99c",
@@ -151,6 +157,34 @@
     1080
    ],
    "version": "2.0"
+  },
+  "MAIN.GamepadIcons": {
+   "kind": "choice",
+   "values": [
+    "PSP",
+    "360",
+    "PS4"
+   ],
+   "frameOfValue": {
+    "PSP": 0,
+    "360": 1,
+    "PS4": 2
+   },
+   "stills": [
+    "MAIN.GamepadIcons.0.webp",
+    "MAIN.GamepadIcons.1.webp",
+    "MAIN.GamepadIcons.2.webp"
+   ],
+   "full": [
+    "MAIN.GamepadIcons.0.full.webp",
+    "MAIN.GamepadIcons.1.full.webp",
+    "MAIN.GamepadIcons.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "1.0"
   }
  }
 }

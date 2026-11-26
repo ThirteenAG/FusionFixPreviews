@@ -8,10 +8,6 @@
  ],
  "fps": 30,
  "files": {
-  "MAIN.FMVWidescreenMode.0.full.webp": "426c91b1f4a4fec5",
-  "MAIN.FMVWidescreenMode.0.webp": "71dea9fac095d5dd",
-  "MAIN.FMVWidescreenMode.1.full.webp": "6656c72cd28e2971",
-  "MAIN.FMVWidescreenMode.1.webp": "d964cdf03ce04f8b",
   "MAIN.FOVFactor.0.full.webp": "62f3b591af90c5d8",
   "MAIN.FOVFactor.0.webp": "fc15d5ce831a51a0",
   "MAIN.FOVFactor.1.full.webp": "be93df06fa12c0ba",
@@ -26,6 +22,12 @@
   "MAIN.FillFrontendBackground.0.webp": "6079a7c89428f731",
   "MAIN.FillFrontendBackground.1.full.webp": "5b8fb04026ca4acb",
   "MAIN.FillFrontendBackground.1.webp": "af27b55ded8b519c",
+  "MAIN.GamepadIcons.0.full.webp": "1943338d22d328c4",
+  "MAIN.GamepadIcons.0.webp": "556cd9683a72d17a",
+  "MAIN.GamepadIcons.1.full.webp": "3697d09e706f49f0",
+  "MAIN.GamepadIcons.1.webp": "48d748b8eef9ad32",
+  "MAIN.GamepadIcons.2.full.webp": "30aaef9790de5555",
+  "MAIN.GamepadIcons.2.webp": "f72acc6407b7bf99",
   "MAIN.HudAspectRatioConstraint.0.full.webp": "fdbac18503788bbc",
   "MAIN.HudAspectRatioConstraint.0.webp": "68a8d80a2d8419f0",
   "MAIN.HudAspectRatioConstraint.1.full.webp": "eb960165f8ba6135",
@@ -128,29 +130,33 @@
    ],
    "version": "26.10.2026.1327"
   },
-  "MAIN.FMVWidescreenMode": {
+  "MAIN.GamepadIcons": {
    "kind": "choice",
    "values": [
-    "0",
-    "1"
+    "1",
+    "2",
+    "3"
    ],
    "frameOfValue": {
-    "0": 0,
-    "1": 1
+    "1": 0,
+    "2": 1,
+    "3": 2
    },
    "stills": [
-    "MAIN.FMVWidescreenMode.0.webp",
-    "MAIN.FMVWidescreenMode.1.webp"
+    "MAIN.GamepadIcons.0.webp",
+    "MAIN.GamepadIcons.1.webp",
+    "MAIN.GamepadIcons.2.webp"
    ],
    "full": [
-    "MAIN.FMVWidescreenMode.0.full.webp",
-    "MAIN.FMVWidescreenMode.1.full.webp"
+    "MAIN.GamepadIcons.0.full.webp",
+    "MAIN.GamepadIcons.1.full.webp",
+    "MAIN.GamepadIcons.2.full.webp"
    ],
    "resolution": [
     1920,
-    810
+    1080
    ],
-   "version": "26.10.2026.1327"
+   "version": "20.11.2026.822"
   }
  }
 }

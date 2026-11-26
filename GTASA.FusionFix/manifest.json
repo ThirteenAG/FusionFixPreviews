@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "GTASA.FusionFix",
- "version": "18.11.2026.228",
+ "version": "25.11.2026.1211",
  "resolution": [
   1920,
   1080
@@ -14,6 +14,10 @@
   "GRAPHICS.ConsoleGamma.0.webp": "f06b7c33b2a85c0e",
   "GRAPHICS.ConsoleGamma.1.full.webp": "b22351d22608fc9d",
   "GRAPHICS.ConsoleGamma.1.webp": "91ec6fda9ffc1001",
+  "GRAPHICS.DisableSpeedBlur.0.full.webp": "168bb306d503a4dd",
+  "GRAPHICS.DisableSpeedBlur.0.webp": "213f84131e253689",
+  "GRAPHICS.DisableSpeedBlur.1.full.webp": "975a06d32e6fe539",
+  "GRAPHICS.DisableSpeedBlur.1.webp": "40f01b34dca982f4",
   "GRAPHICS.TransparentMenu.0.webp": "00600e071a420072",
   "GRAPHICS.TransparentMenu.1.webp": "a604d24b79e7b521",
   "MAIN.CutsceneBorders.0.full.webp": "59b52c6796fd419e",
@@ -118,7 +122,11 @@
   "MISC.HQRadarDisc.1.webp": "6d38546548c48a9e",
   "MISC.ReplaceTextShadowWithOutline.0.webp": "4279340843499649",
   "MISC.ReplaceTextShadowWithOutline.1.webp": "a58d7dd123f71016",
-  "MISC.ReplaceTextShadowWithOutline.2.webp": "140f33b12fb6adfb"
+  "MISC.ReplaceTextShadowWithOutline.2.webp": "140f33b12fb6adfb",
+  "MISC.VCSCamShake.0.full.webp": "6ed905a8ac75ac75",
+  "MISC.VCSCamShake.0.webp": "0b4af6508b94ebc4",
+  "MISC.VCSCamShake.1.full.webp": "74353171714369fc",
+  "MISC.VCSCamShake.1.webp": "d09e29dcd8560b71"
  },
  "settings": {
   "MAIN.HudAspectRatioConstraint": {
@@ -810,6 +818,54 @@
     720
    ],
    "version": "18.11.2026.228"
+  },
+  "GRAPHICS.DisableSpeedBlur": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "GRAPHICS.DisableSpeedBlur.0.webp",
+    "GRAPHICS.DisableSpeedBlur.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.DisableSpeedBlur.0.full.webp",
+    "GRAPHICS.DisableSpeedBlur.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1211"
+  },
+  "MISC.VCSCamShake": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MISC.VCSCamShake.0.webp",
+    "MISC.VCSCamShake.1.webp"
+   ],
+   "full": [
+    "MISC.VCSCamShake.0.full.webp",
+    "MISC.VCSCamShake.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.1211"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "TonyHawksAmericanWasteland.FusionFix",
- "version": "18.11.2026.438",
+ "version": "20.11.2026.822",
  "resolution": [
   1920,
   1080
@@ -16,6 +16,10 @@
   "MAIN.CutsceneBorders.2.webp": "7909abfee3004430",
   "MAIN.CutsceneBorders.3.full.webp": "42971cd20eb480d5",
   "MAIN.CutsceneBorders.3.webp": "49980869e4fbc0b2",
+  "MAIN.FOVFactor.0.full.webp": "e00c91c99a833116",
+  "MAIN.FOVFactor.0.webp": "45282f30de219263",
+  "MAIN.FOVFactor.1.full.webp": "281cd9d477ac77e4",
+  "MAIN.FOVFactor.1.webp": "fc3cb4a29036db16",
   "MAIN.GamepadIcons.0.full.webp": "9686f889963f58f1",
   "MAIN.GamepadIcons.0.webp": "b35b000881526f5e",
   "MAIN.GamepadIcons.1.full.webp": "fffbe973b9151778",
@@ -151,6 +155,30 @@
     1080
    ],
    "version": "18.11.2026.438"
+  },
+  "MAIN.FOVFactor": {
+   "kind": "float",
+   "values": [
+    0.5,
+    2.0
+   ],
+   "frameOfValue": {
+    "0.5": 0,
+    "2.0": 1
+   },
+   "stills": [
+    "MAIN.FOVFactor.0.webp",
+    "MAIN.FOVFactor.1.webp"
+   ],
+   "full": [
+    "MAIN.FOVFactor.0.full.webp",
+    "MAIN.FOVFactor.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.822"
   }
  }
 }

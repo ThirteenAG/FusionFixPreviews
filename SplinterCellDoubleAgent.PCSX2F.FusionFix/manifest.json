@@ -1,13 +1,25 @@
 {
  "format": 1,
  "plugin": "SplinterCellDoubleAgent.PCSX2F.FusionFix",
- "version": "1.0",
+ "version": "25.11.2026",
  "resolution": [
-  1920,
-  1080
+  1600,
+  900
  ],
  "fps": 30,
  "files": {
+  "MAIN.CutsceneBorders.0.full.webp": "6ab8ed2eb9ba3be4",
+  "MAIN.CutsceneBorders.0.webp": "862ab930ef29ac83",
+  "MAIN.CutsceneBorders.1.full.webp": "4b5dc4d5602dadaf",
+  "MAIN.CutsceneBorders.1.webp": "be0bed1a9671ff51",
+  "MAIN.CutsceneBorders.2.full.webp": "72b31dade7a19fd7",
+  "MAIN.CutsceneBorders.2.webp": "51f7ec60be01015b",
+  "MAIN.CutsceneBorders.3.full.webp": "a538007d0e668423",
+  "MAIN.CutsceneBorders.3.webp": "de95837e5922aeb8",
+  "MAIN.FMVWidescreenMode.0.full.webp": "6a07c943c945b221",
+  "MAIN.FMVWidescreenMode.0.webp": "dda3ce27f7083451",
+  "MAIN.FMVWidescreenMode.1.full.webp": "adcb0e2c80340428",
+  "MAIN.FMVWidescreenMode.1.webp": "46cd1ede2d7bb512",
   "MAIN.FOVFactor.0.full.webp": "80e2eda7e1ea75a1",
   "MAIN.FOVFactor.0.webp": "ff1b24e7e5cba0e2",
   "MAIN.FOVFactor.1.full.webp": "10a8912b137b4dda",
@@ -151,6 +163,62 @@
     1080
    ],
    "version": "1.0"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp",
+    "MAIN.CutsceneBorders.2.webp",
+    "MAIN.CutsceneBorders.3.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp",
+    "MAIN.CutsceneBorders.2.full.webp",
+    "MAIN.CutsceneBorders.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ],
+   "version": "25.11.2026"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1600,
+    900
+   ],
+   "version": "25.11.2026"
   }
  }
 }

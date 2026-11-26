@@ -1,10 +1,10 @@
 {
  "format": 1,
  "plugin": "NFSUndercover.FusionFix",
- "version": "27.10.2026.557",
+ "version": "19.11.2026.1401",
  "resolution": [
   1920,
-  810
+  1080
  ],
  "fps": 30,
  "files": {
@@ -12,6 +12,10 @@
   "GRAPHICS.AntiAliasing.0.webp": "293a57452d336f0e",
   "GRAPHICS.AntiAliasing.1.full.webp": "a8c03343d7746de5",
   "GRAPHICS.AntiAliasing.1.webp": "bd311acc507ab4e3",
+  "GRAPHICS.BloomIntensity.0.full.webp": "355f711991fdfc0b",
+  "GRAPHICS.BloomIntensity.0.webp": "bcb0a971cb172c3c",
+  "GRAPHICS.BloomIntensity.1.full.webp": "ab4ab684e97cc57d",
+  "GRAPHICS.BloomIntensity.1.webp": "6fd2e24ebb0c8c9f",
   "GRAPHICS.ConsoleGamma.0.full.webp": "c7647e94d8b80c61",
   "GRAPHICS.ConsoleGamma.0.webp": "4f50532dea155073",
   "GRAPHICS.ConsoleGamma.1.full.webp": "298fdde7a6f3a062",
@@ -24,6 +28,10 @@
   "GRAPHICS.Scaling.0.webp": "7ce6f1be4949e094",
   "GRAPHICS.Scaling.1.full.webp": "d3dd7b30cee7700d",
   "GRAPHICS.Scaling.1.webp": "6cf98dbbc2a56be5",
+  "GRAPHICS.ShadowResolution.0.full.webp": "5a51a771a84409fd",
+  "GRAPHICS.ShadowResolution.0.webp": "53d87f688993fb14",
+  "GRAPHICS.ShadowResolution.1.full.webp": "7c651188c5e96ec5",
+  "GRAPHICS.ShadowResolution.1.webp": "580a223eff7b68f8",
   "MAIN.CutsceneBorders.0.full.webp": "ebd380c288b7950e",
   "MAIN.CutsceneBorders.0.webp": "2252a4dd69002be4",
   "MAIN.CutsceneBorders.1.full.webp": "3af83e2d1856779d",
@@ -229,6 +237,54 @@
     540
    ],
    "version": "27.10.2026.557"
+  },
+  "GRAPHICS.BloomIntensity": {
+   "kind": "number",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "GRAPHICS.BloomIntensity.0.webp",
+    "GRAPHICS.BloomIntensity.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.BloomIntensity.0.full.webp",
+    "GRAPHICS.BloomIntensity.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "19.11.2026.1401"
+  },
+  "GRAPHICS.ShadowResolution": {
+   "kind": "number",
+   "values": [
+    "256",
+    "8192"
+   ],
+   "frameOfValue": {
+    "256": 0,
+    "8192": 1
+   },
+   "stills": [
+    "GRAPHICS.ShadowResolution.0.webp",
+    "GRAPHICS.ShadowResolution.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.ShadowResolution.0.full.webp",
+    "GRAPHICS.ShadowResolution.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "19.11.2026.1401"
   }
  }
 }

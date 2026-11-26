@@ -1,23 +1,29 @@
 {
  "format": 1,
  "plugin": "FarCry64.FusionFix",
- "version": "9.11.2026.2247",
+ "version": "20.11.2026.0822",
  "resolution": [
   1920,
   1080
  ],
  "fps": 30,
  "files": {
-  "MAIN.HudAspectRatioConstraint.0.full.webp": "609835e0e08d703a",
-  "MAIN.HudAspectRatioConstraint.0.webp": "9b4315ac8479253e",
-  "MAIN.HudAspectRatioConstraint.1.full.webp": "42f7ee0545f66029",
-  "MAIN.HudAspectRatioConstraint.1.webp": "d7a81e2673babeb1",
-  "MAIN.HudAspectRatioConstraint.2.full.webp": "9d22e6a9d018b82b",
-  "MAIN.HudAspectRatioConstraint.2.webp": "253ae698af403e20",
-  "MAIN.HudAspectRatioConstraint.3.full.webp": "23e1619285ee9467",
-  "MAIN.HudAspectRatioConstraint.3.webp": "cd69f39fef44ed53",
-  "MAIN.HudAspectRatioConstraint.4.full.webp": "a6a78349035699f8",
-  "MAIN.HudAspectRatioConstraint.4.webp": "0a67c416d0b3b479",
+  "GRAPHICS.AntiAliasing.0.full.webp": "0715c185d33c592c",
+  "GRAPHICS.AntiAliasing.0.webp": "b78741d11f717a5a",
+  "GRAPHICS.AntiAliasing.1.full.webp": "e0672eedcb604708",
+  "GRAPHICS.AntiAliasing.1.webp": "6dbee46345d42d83",
+  "GRAPHICS.ConsoleGamma.0.full.webp": "4fc1579568f52ae4",
+  "GRAPHICS.ConsoleGamma.0.webp": "b84b23d9e52f2695",
+  "GRAPHICS.ConsoleGamma.1.full.webp": "b2c97851420c253a",
+  "GRAPHICS.ConsoleGamma.1.webp": "3fb7201cfed68dfb",
+  "MAIN.CutsceneBorders.0.full.webp": "b844f58ca37a157a",
+  "MAIN.CutsceneBorders.0.webp": "8c9ee5a055b8e96d",
+  "MAIN.CutsceneBorders.1.full.webp": "90e9b9c62028328e",
+  "MAIN.CutsceneBorders.1.webp": "8a63c8c2a1ea3936",
+  "MAIN.FMVWidescreenMode.0.full.webp": "4a1aec9914b5ea8c",
+  "MAIN.FMVWidescreenMode.0.webp": "662cd6390b3dd3ac",
+  "MAIN.FMVWidescreenMode.1.full.webp": "0f3d2eb6cbc9e29e",
+  "MAIN.FMVWidescreenMode.1.webp": "0e78a18340f40915",
   "MAIN.FOVFactor.0.full.webp": "7a0125a98dada1b3",
   "MAIN.FOVFactor.0.webp": "49d1232458ced21d",
   "MAIN.FOVFactor.1.full.webp": "f7e3c69e2ab65fcd",
@@ -28,10 +34,16 @@
   "MAIN.FOVFactor.3.webp": "20b2b57fa38d8b5a",
   "MAIN.FOVFactor.4.full.webp": "b5766677e8349474",
   "MAIN.FOVFactor.4.webp": "ecfd4d487aa68671",
-  "GRAPHICS.ConsoleGamma.0.full.webp": "4fc1579568f52ae4",
-  "GRAPHICS.ConsoleGamma.0.webp": "b84b23d9e52f2695",
-  "GRAPHICS.ConsoleGamma.1.full.webp": "b2c97851420c253a",
-  "GRAPHICS.ConsoleGamma.1.webp": "3fb7201cfed68dfb"
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "609835e0e08d703a",
+  "MAIN.HudAspectRatioConstraint.0.webp": "9b4315ac8479253e",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "42f7ee0545f66029",
+  "MAIN.HudAspectRatioConstraint.1.webp": "d7a81e2673babeb1",
+  "MAIN.HudAspectRatioConstraint.2.full.webp": "9d22e6a9d018b82b",
+  "MAIN.HudAspectRatioConstraint.2.webp": "253ae698af403e20",
+  "MAIN.HudAspectRatioConstraint.3.full.webp": "23e1619285ee9467",
+  "MAIN.HudAspectRatioConstraint.3.webp": "cd69f39fef44ed53",
+  "MAIN.HudAspectRatioConstraint.4.full.webp": "a6a78349035699f8",
+  "MAIN.HudAspectRatioConstraint.4.webp": "0a67c416d0b3b479"
  },
  "settings": {
   "MAIN.HudAspectRatioConstraint": {
@@ -129,6 +141,78 @@
     1080
    ],
    "version": "9.11.2026.2247"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.0822"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "3": 1
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.0822"
+  },
+  "GRAPHICS.AntiAliasing": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "GRAPHICS.AntiAliasing.0.webp",
+    "GRAPHICS.AntiAliasing.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.AntiAliasing.0.full.webp",
+    "GRAPHICS.AntiAliasing.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "20.11.2026.0822"
   }
  }
 }
