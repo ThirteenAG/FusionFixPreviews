@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "SilentHill3.FusionFix",
- "version": "25.11.2026.1211",
+ "version": "25.11.2026.2232",
  "resolution": [
   1920,
   1080
@@ -72,6 +72,10 @@
   "MAIN.FOVFactor.3.webp": "6c943600e17e866c",
   "MAIN.FOVFactor.4.full.webp": "367477de164d939c",
   "MAIN.FOVFactor.4.webp": "5dc84cf114862a4a",
+  "MAIN.FullscreenImages.0.full.webp": "ebd3d2f70856a687",
+  "MAIN.FullscreenImages.0.webp": "9fa6b02f4fe138d2",
+  "MAIN.FullscreenImages.1.full.webp": "ccad33b8bb7bce5e",
+  "MAIN.FullscreenImages.1.webp": "8541d99a6d18e8fc",
   "MAIN.GamepadIcons.0.full.webp": "a0ab092be8f15501",
   "MAIN.GamepadIcons.0.webp": "bf6b4a9492f52c81",
   "MAIN.GamepadIcons.1.full.webp": "603ca9fd55181f5e",
@@ -435,6 +439,30 @@
     1080
    ],
    "version": "25.11.2026.1211"
+  },
+  "MAIN.FullscreenImages": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FullscreenImages.0.webp",
+    "MAIN.FullscreenImages.1.webp"
+   ],
+   "full": [
+    "MAIN.FullscreenImages.0.full.webp",
+    "MAIN.FullscreenImages.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232"
   }
  }
 }

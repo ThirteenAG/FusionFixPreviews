@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "Gun.FusionFix",
- "version": "7.11.2026.1022",
+ "version": "25.11.2026.2232",
  "resolution": [
   1920,
   1080
@@ -28,6 +28,14 @@
   "MAIN.FOVFactor.3.webp": "731475ee81315311",
   "MAIN.FOVFactor.4.full.webp": "fbcab469218a7f2f",
   "MAIN.FOVFactor.4.webp": "68ffd7970c75406c",
+  "MAIN.GamepadIcons.0.full.webp": "15cb747c49dbacbd",
+  "MAIN.GamepadIcons.0.webp": "edd8fc1415af13df",
+  "MAIN.GamepadIcons.1.full.webp": "15cb747c49dbacbd",
+  "MAIN.GamepadIcons.1.webp": "edd8fc1415af13df",
+  "MAIN.GamepadIcons.2.full.webp": "68b8a7102fac1684",
+  "MAIN.GamepadIcons.2.webp": "fa1a297f366cea57",
+  "MAIN.GamepadIcons.3.full.webp": "38e32ad381ec9d83",
+  "MAIN.GamepadIcons.3.webp": "40887b33bfa00862",
   "MAIN.HudAspectRatioConstraint.0.full.webp": "58bda39b6df5f780",
   "MAIN.HudAspectRatioConstraint.0.webp": "d588f7d2e167c9bc",
   "MAIN.HudAspectRatioConstraint.1.full.webp": "ef4902fcbb27f1a7",
@@ -157,6 +165,38 @@
     1080
    ],
    "version": "7.11.2026.1022"
+  },
+  "MAIN.GamepadIcons": {
+   "kind": "enum",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+   },
+   "stills": [
+    "MAIN.GamepadIcons.0.webp",
+    "MAIN.GamepadIcons.1.webp",
+    "MAIN.GamepadIcons.2.webp",
+    "MAIN.GamepadIcons.3.webp"
+   ],
+   "full": [
+    "MAIN.GamepadIcons.0.full.webp",
+    "MAIN.GamepadIcons.1.full.webp",
+    "MAIN.GamepadIcons.2.full.webp",
+    "MAIN.GamepadIcons.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232"
   }
  }
 }

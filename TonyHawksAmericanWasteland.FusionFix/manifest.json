@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "TonyHawksAmericanWasteland.FusionFix",
- "version": "20.11.2026.822",
+ "version": "25.11.2026.2232-d545cc29",
  "resolution": [
   1920,
   1080
@@ -34,36 +34,12 @@
   "MAIN.HudAspectRatioConstraint.1.webp": "c0c5427fdd34fed4",
   "MAIN.HudAspectRatioConstraint.2.full.webp": "52970640e65cea1a",
   "MAIN.HudAspectRatioConstraint.2.webp": "d617c63671171817",
-  "MAIN.SkipIntro.0.full.webp": "8db7bc69334c77ae",
-  "MAIN.SkipIntro.0.webp": "4909d1b9b31aa94a",
-  "MAIN.SkipIntro.1.full.webp": "cdb8d1d851b90e1a",
-  "MAIN.SkipIntro.1.webp": "ed906ec502c0369b"
+  "MAIN.SkipIntro.0.full.webp": "3415d580f19cc1ba",
+  "MAIN.SkipIntro.0.webp": "8e053d74f99c5c3f",
+  "MAIN.SkipIntro.1.full.webp": "9e4b4fa1e3e93ffc",
+  "MAIN.SkipIntro.1.webp": "cdc1d5a59e5aa629"
  },
  "settings": {
-  "MAIN.SkipIntro": {
-   "kind": "bool",
-   "values": [
-    "0",
-    "1"
-   ],
-   "frameOfValue": {
-    "0": 0,
-    "1": 1
-   },
-   "stills": [
-    "MAIN.SkipIntro.0.webp",
-    "MAIN.SkipIntro.1.webp"
-   ],
-   "full": [
-    "MAIN.SkipIntro.0.full.webp",
-    "MAIN.SkipIntro.1.full.webp"
-   ],
-   "resolution": [
-    1600,
-    900
-   ],
-   "version": "2.11.2026.2114"
-  },
   "MAIN.CutsceneBorders": {
    "kind": "choice",
    "values": [
@@ -179,6 +155,30 @@
     1080
    ],
    "version": "20.11.2026.822"
+  },
+  "MAIN.SkipIntro": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.SkipIntro.0.webp",
+    "MAIN.SkipIntro.1.webp"
+   ],
+   "full": [
+    "MAIN.SkipIntro.0.full.webp",
+    "MAIN.SkipIntro.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232-d545cc29"
   }
  }
 }

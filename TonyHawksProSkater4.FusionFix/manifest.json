@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "TonyHawksProSkater4.FusionFix",
- "version": "18.11.2026.228",
+ "version": "25.11.2026.2232-d545cc29",
  "resolution": [
   1920,
   1080
@@ -18,52 +18,20 @@
   "MAIN.FOVFactor.3.webp": "31ee37ec45ec29f2",
   "MAIN.FOVFactor.4.full.webp": "669eb9c6d663a698",
   "MAIN.FOVFactor.4.webp": "815704ea3acb3823",
-  "MAIN.GamepadIcons.0.full.webp": "302ed981b8eb6710",
-  "MAIN.GamepadIcons.0.webp": "6e94acae639d1878",
-  "MAIN.GamepadIcons.1.full.webp": "80c18b0271bca367",
-  "MAIN.GamepadIcons.1.webp": "3d0e802b684428ca",
-  "MAIN.GamepadIcons.2.full.webp": "6847b9470ad301e7",
-  "MAIN.GamepadIcons.2.webp": "6926a1b0db4f94a2",
-  "MAIN.GamepadIcons.3.full.webp": "332d1f5e6c5e83f2",
-  "MAIN.GamepadIcons.3.webp": "a4273195f0bc08b5",
+  "MAIN.GamepadIcons.0.full.webp": "7c0e2978d3541704",
+  "MAIN.GamepadIcons.0.webp": "506dc1daaae7ea5a",
+  "MAIN.GamepadIcons.1.full.webp": "3d0481a281e4c31b",
+  "MAIN.GamepadIcons.1.webp": "4537ef4c5c42704f",
+  "MAIN.GamepadIcons.2.full.webp": "883b30aa1a088c26",
+  "MAIN.GamepadIcons.2.webp": "62c2d95dcbf3ed41",
+  "MAIN.GamepadIcons.3.full.webp": "780b9279939d4010",
+  "MAIN.GamepadIcons.3.webp": "ca0cea3c40e74d43",
   "MAIN.HudAspectRatioConstraint.0.full.webp": "b44a77be1ce7a5f9",
   "MAIN.HudAspectRatioConstraint.0.webp": "363bbbfab41718c6",
   "MAIN.HudAspectRatioConstraint.1.full.webp": "e5be629e50d95f9e",
   "MAIN.HudAspectRatioConstraint.1.webp": "118bea59252a65df"
  },
  "settings": {
-  "MAIN.GamepadIcons": {
-   "kind": "choice",
-   "values": [
-    "0",
-    "1",
-    "2",
-    "3"
-   ],
-   "frameOfValue": {
-    "0": 0,
-    "1": 1,
-    "2": 2,
-    "3": 3
-   },
-   "stills": [
-    "MAIN.GamepadIcons.0.webp",
-    "MAIN.GamepadIcons.1.webp",
-    "MAIN.GamepadIcons.2.webp",
-    "MAIN.GamepadIcons.3.webp"
-   ],
-   "full": [
-    "MAIN.GamepadIcons.0.full.webp",
-    "MAIN.GamepadIcons.1.full.webp",
-    "MAIN.GamepadIcons.2.full.webp",
-    "MAIN.GamepadIcons.3.full.webp"
-   ],
-   "resolution": [
-    1920,
-    1080
-   ],
-   "version": "18.11.2026.228"
-  },
   "MAIN.HudAspectRatioConstraint": {
    "kind": "string",
    "values": [
@@ -123,6 +91,38 @@
     1080
    ],
    "version": "18.11.2026.228"
+  },
+  "MAIN.GamepadIcons": {
+   "kind": "choice",
+   "values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+   },
+   "stills": [
+    "MAIN.GamepadIcons.0.webp",
+    "MAIN.GamepadIcons.1.webp",
+    "MAIN.GamepadIcons.2.webp",
+    "MAIN.GamepadIcons.3.webp"
+   ],
+   "full": [
+    "MAIN.GamepadIcons.0.full.webp",
+    "MAIN.GamepadIcons.1.full.webp",
+    "MAIN.GamepadIcons.2.full.webp",
+    "MAIN.GamepadIcons.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232-d545cc29"
   }
  }
 }

@@ -24,10 +24,6 @@
   "MAIN.CutsceneBorders.2.webp": "39cefbca71655368",
   "MAIN.CutsceneBorders.3.full.webp": "a4167e6f22f989f1",
   "MAIN.CutsceneBorders.3.webp": "2a231ab935ddc8cc",
-  "MAIN.FMVWidescreenMode.0.full.webp": "70ea15f3d4ddb012",
-  "MAIN.FMVWidescreenMode.0.webp": "5d2777081ca38c0f",
-  "MAIN.FMVWidescreenMode.1.full.webp": "0792005790705e06",
-  "MAIN.FMVWidescreenMode.1.webp": "808c10b6ad3a5071",
   "MAIN.FOVFactor.0.full.webp": "6fcae332f3c22760",
   "MAIN.FOVFactor.0.webp": "56819a2752b417c0",
   "MAIN.FOVFactor.1.full.webp": "7e8d086cdf7a40eb",
@@ -167,30 +163,6 @@
    "full": [
     "GRAPHICS.ConsoleGamma.0.full.webp",
     "GRAPHICS.ConsoleGamma.1.full.webp"
-   ],
-   "resolution": [
-    2560,
-    720
-   ],
-   "version": "29.10.2026.0111-2f4fd57"
-  },
-  "MAIN.FMVWidescreenMode": {
-   "kind": "choice",
-   "values": [
-    0,
-    1
-   ],
-   "frameOfValue": {
-    "0": 0,
-    "1": 1
-   },
-   "stills": [
-    "MAIN.FMVWidescreenMode.0.webp",
-    "MAIN.FMVWidescreenMode.1.webp"
-   ],
-   "full": [
-    "MAIN.FMVWidescreenMode.0.full.webp",
-    "MAIN.FMVWidescreenMode.1.full.webp"
    ],
    "resolution": [
     2560,

@@ -1,10 +1,10 @@
 {
  "format": 1,
  "plugin": "ResidentEvil5.FusionFix",
- "version": "25.11.2026",
+ "version": "undefined",
  "resolution": [
   1920,
-  1080
+  540
  ],
  "fps": 30,
  "files": {
@@ -12,6 +12,14 @@
   "MAIN.ColorFilter.0.webp": "2f600e5d11ed91a5",
   "MAIN.ColorFilter.1.full.webp": "6f2de342073b613b",
   "MAIN.ColorFilter.1.webp": "1d40564df66c511f",
+  "MAIN.CutsceneBorders.0.full.webp": "02424d53e9f2f1fb",
+  "MAIN.CutsceneBorders.0.webp": "73f0a77c89f2688b",
+  "MAIN.CutsceneBorders.1.full.webp": "c5ca628d530fdc0e",
+  "MAIN.CutsceneBorders.1.webp": "ebda5fb6f21c9eb8",
+  "MAIN.CutsceneBorders.2.full.webp": "3f5d7a5da2e7d91d",
+  "MAIN.CutsceneBorders.2.webp": "d7051262fffe2f0d",
+  "MAIN.CutsceneBorders.3.full.webp": "3e0d4baead7513dd",
+  "MAIN.CutsceneBorders.3.webp": "c48e5e8f120e8e81",
   "MAIN.FOVFactor.0.full.webp": "9481fe3f9925d323",
   "MAIN.FOVFactor.0.webp": "cc6b2b518887e5e8",
   "MAIN.FOVFactor.1.full.webp": "ac57efd1d3955348",
@@ -19,9 +27,42 @@
   "MAIN.FOVFactor.2.full.webp": "50a28552c93e11e2",
   "MAIN.FOVFactor.2.webp": "e7cc8aedfc77b522",
   "MAIN.FOVFactor.3.full.webp": "d5b6f1b72f4cd80b",
-  "MAIN.FOVFactor.3.webp": "22eb41a7fc627b30"
+  "MAIN.FOVFactor.3.webp": "22eb41a7fc627b30",
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "d5b6b436a7f4a870",
+  "MAIN.HudAspectRatioConstraint.0.webp": "5e064b1aca404ebf",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "62324c17d095f748",
+  "MAIN.HudAspectRatioConstraint.1.webp": "a221dc69fd838ba8",
+  "MAIN.HudAspectRatioConstraint.2.full.webp": "5f63579651333def",
+  "MAIN.HudAspectRatioConstraint.2.webp": "ced129444df9970e"
  },
  "settings": {
+  "MAIN.HudAspectRatioConstraint": {
+   "kind": "string",
+   "values": [
+    "4:3",
+    "16:9",
+    "Auto"
+   ],
+   "frameOfValue": {
+    "4:3": 0,
+    "16:9": 1,
+    "Auto": 2
+   },
+   "stills": [
+    "MAIN.HudAspectRatioConstraint.0.webp",
+    "MAIN.HudAspectRatioConstraint.1.webp",
+    "MAIN.HudAspectRatioConstraint.2.webp"
+   ],
+   "full": [
+    "MAIN.HudAspectRatioConstraint.0.full.webp",
+    "MAIN.HudAspectRatioConstraint.1.full.webp",
+    "MAIN.HudAspectRatioConstraint.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ]
+  },
   "MAIN.ColorFilter": {
    "kind": "bool",
    "values": [
@@ -43,7 +84,8 @@
    "resolution": [
     1920,
     1080
-   ]
+   ],
+   "version": "25.11.2026"
   },
   "MAIN.FOVFactor": {
    "kind": "float",
@@ -74,7 +116,40 @@
    "resolution": [
     1920,
     1080
-   ]
+   ],
+   "version": "25.11.2026"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp",
+    "MAIN.CutsceneBorders.2.webp",
+    "MAIN.CutsceneBorders.3.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp",
+    "MAIN.CutsceneBorders.2.full.webp",
+    "MAIN.CutsceneBorders.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ],
+   "version": "25.11.2026.2232"
   }
  }
 }

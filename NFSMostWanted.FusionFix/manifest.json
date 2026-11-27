@@ -1,10 +1,10 @@
 {
  "format": 1,
  "plugin": "NFSMostWanted.FusionFix",
- "version": "23.11.2026.0047-f26357ec",
+ "version": "25.11.2026.2232",
  "resolution": [
   1920,
-  810
+  1080
  ],
  "fps": 30,
  "files": {
@@ -32,10 +32,10 @@
   "MAIN.CutsceneBorders.0.webp": "7212409bfe1273ff",
   "MAIN.CutsceneBorders.1.full.webp": "3a1646a43e5dd049",
   "MAIN.CutsceneBorders.1.webp": "3bacc82ef1be96d8",
-  "MAIN.FMVWidescreenMode.0.full.webp": "40deed23a7140d01",
-  "MAIN.FMVWidescreenMode.0.webp": "7320c2d37dbf3d11",
-  "MAIN.FMVWidescreenMode.1.full.webp": "6a560f5983e4651f",
-  "MAIN.FMVWidescreenMode.1.webp": "32647a0dae7e8f32",
+  "MAIN.FMVWidescreenMode.0.full.webp": "d1399bc184872ed7",
+  "MAIN.FMVWidescreenMode.0.webp": "9a203eb680ce5a33",
+  "MAIN.FMVWidescreenMode.1.full.webp": "da349f276ba0e897",
+  "MAIN.FMVWidescreenMode.1.webp": "ec454b79a3fb8a8c",
   "MAIN.FOVFactor.0.full.webp": "e707d3400e54c728",
   "MAIN.FOVFactor.0.webp": "3c4eec49e05861d5",
   "MAIN.FOVFactor.1.full.webp": "a3ba2a0bfc67328e",
@@ -165,30 +165,6 @@
    "resolution": [
     1920,
     810
-   ],
-   "version": "27.10.2026.36"
-  },
-  "MAIN.FMVWidescreenMode": {
-   "kind": "choice",
-   "values": [
-    "0",
-    "1"
-   ],
-   "frameOfValue": {
-    "0": 0,
-    "1": 1
-   },
-   "stills": [
-    "MAIN.FMVWidescreenMode.0.webp",
-    "MAIN.FMVWidescreenMode.1.webp"
-   ],
-   "full": [
-    "MAIN.FMVWidescreenMode.0.full.webp",
-    "MAIN.FMVWidescreenMode.1.full.webp"
-   ],
-   "resolution": [
-    1920,
-    540
    ],
    "version": "27.10.2026.36"
   },
@@ -343,6 +319,30 @@
     810
    ],
    "version": "23.11.2026.0047-f26357ec"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "enum",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232"
   }
  }
 }

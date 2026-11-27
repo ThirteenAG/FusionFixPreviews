@@ -1,10 +1,10 @@
 {
  "format": 1,
  "plugin": "ResidentEvil6.FusionFix",
- "version": "25.11.2026",
+ "version": "undefined",
  "resolution": [
   1920,
-  1080
+  540
  ],
  "fps": 30,
  "files": {
@@ -20,6 +20,18 @@
   "MAIN.DisableObjectiveIndicator.0.webp": "a33a126fa794ca9a",
   "MAIN.DisableObjectiveIndicator.1.full.webp": "d3919ae01864c285",
   "MAIN.DisableObjectiveIndicator.1.webp": "654813e6ab47b17c",
+  "MAIN.FMVWidescreenMode.0.full.webp": "dea94f220b2c47ed",
+  "MAIN.FMVWidescreenMode.0.webp": "a630545b8c244cea",
+  "MAIN.FMVWidescreenMode.1.full.webp": "67724e5fcc54c971",
+  "MAIN.FMVWidescreenMode.1.webp": "b74cb27de115abea",
+  "MAIN.FOVFactor.0.full.webp": "9d1a3542460b2d88",
+  "MAIN.FOVFactor.0.webp": "55e82f6c2f1f14ef",
+  "MAIN.FOVFactor.1.full.webp": "4f55dc5c9ea6f248",
+  "MAIN.FOVFactor.1.webp": "b96a4fb898543515",
+  "MAIN.FOVFactor.2.full.webp": "80468108fa419cc4",
+  "MAIN.FOVFactor.2.webp": "a094407d51dcfc2c",
+  "MAIN.FOVFactor.3.full.webp": "cd1bae6b4a590794",
+  "MAIN.FOVFactor.3.webp": "363f0c1df20ea63f",
   "MAIN.GamepadIcons.0.full.webp": "0ba9dcb21d909d5b",
   "MAIN.GamepadIcons.0.webp": "a8f560870426192a",
   "MAIN.GamepadIcons.1.full.webp": "e5592c51fbdeda84",
@@ -28,12 +40,51 @@
   "MAIN.GamepadIcons.2.webp": "84009ee8f63d1e6e",
   "MAIN.GamepadIcons.3.full.webp": "6c77a6071c7791ce",
   "MAIN.GamepadIcons.3.webp": "6ad3bb02f32542b0",
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "294ad76ad03a4dcc",
+  "MAIN.HudAspectRatioConstraint.0.webp": "0507812d408c2c0f",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "dce78c22f0ede31d",
+  "MAIN.HudAspectRatioConstraint.1.webp": "f1a874c06d5ee5a8",
+  "MAIN.HudAspectRatioConstraint.2.full.webp": "f873f063b9995f04",
+  "MAIN.HudAspectRatioConstraint.2.webp": "984c6d228c510d04",
+  "MAIN.HudAspectRatioConstraint.3.full.webp": "58da458d40161166",
+  "MAIN.HudAspectRatioConstraint.3.webp": "e186deb14d9ef121",
   "MAIN.SplitScreenLayout.0.full.webp": "849eb0542f57b4f9",
   "MAIN.SplitScreenLayout.0.webp": "fce9e8a9f65c433c",
   "MAIN.SplitScreenLayout.1.full.webp": "24e5e1d039b04bb0",
   "MAIN.SplitScreenLayout.1.webp": "fd4a52eb107ff2a2"
  },
  "settings": {
+  "MAIN.FOVFactor": {
+   "kind": "float",
+   "values": [
+    "0.75",
+    "1.0",
+    "1.25",
+    "1.5"
+   ],
+   "frameOfValue": {
+    "0.75": 0,
+    "1.0": 1,
+    "1.25": 2,
+    "1.5": 3
+   },
+   "stills": [
+    "MAIN.FOVFactor.0.webp",
+    "MAIN.FOVFactor.1.webp",
+    "MAIN.FOVFactor.2.webp",
+    "MAIN.FOVFactor.3.webp"
+   ],
+   "full": [
+    "MAIN.FOVFactor.0.full.webp",
+    "MAIN.FOVFactor.1.full.webp",
+    "MAIN.FOVFactor.2.full.webp",
+    "MAIN.FOVFactor.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ]
+  },
   "MAIN.CutsceneBorders": {
    "kind": "choice",
    "values": [
@@ -63,7 +114,8 @@
    "resolution": [
     1920,
     540
-   ]
+   ],
+   "version": "25.11.2026"
   },
   "MAIN.SplitScreenLayout": {
    "kind": "choice",
@@ -86,7 +138,8 @@
    "resolution": [
     1920,
     540
-   ]
+   ],
+   "version": "25.11.2026"
   },
   "MAIN.DisableObjectiveIndicator": {
    "kind": "bool",
@@ -143,6 +196,62 @@
     1080
    ],
    "version": "18.11.2026.620"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ],
+   "version": "25.11.2026.2232"
+  },
+  "MAIN.HudAspectRatioConstraint": {
+   "kind": "string",
+   "values": [
+    "Auto",
+    "21:9",
+    "16:9",
+    "4:3"
+   ],
+   "frameOfValue": {
+    "Auto": 0,
+    "21:9": 1,
+    "16:9": 2,
+    "4:3": 3
+   },
+   "stills": [
+    "MAIN.HudAspectRatioConstraint.0.webp",
+    "MAIN.HudAspectRatioConstraint.1.webp",
+    "MAIN.HudAspectRatioConstraint.2.webp",
+    "MAIN.HudAspectRatioConstraint.3.webp"
+   ],
+   "full": [
+    "MAIN.HudAspectRatioConstraint.0.full.webp",
+    "MAIN.HudAspectRatioConstraint.1.full.webp",
+    "MAIN.HudAspectRatioConstraint.2.full.webp",
+    "MAIN.HudAspectRatioConstraint.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ],
+   "version": "25.11.2026.2232"
   }
  }
 }

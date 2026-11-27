@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "HiddenandDangerous2.FusionFix",
- "version": "20.11.2026.822",
+ "version": "25.11.2026.2232",
  "resolution": [
   1920,
   1080
@@ -18,36 +18,12 @@
   "MAIN.FOVFactor.1.webp": "a5948e844eff267b",
   "MAIN.FOVFactor.2.full.webp": "40be5ff36a102572",
   "MAIN.FOVFactor.2.webp": "0351e04dae27f52d",
-  "MAIN.HudAspectRatioConstraint.0.full.webp": "7c1478c266545386",
-  "MAIN.HudAspectRatioConstraint.0.webp": "c59a7be3b33106ba",
-  "MAIN.HudAspectRatioConstraint.1.full.webp": "1b84fc63b5647250",
-  "MAIN.HudAspectRatioConstraint.1.webp": "5600eb65235cbd5d"
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "23b4bf4f23186bda",
+  "MAIN.HudAspectRatioConstraint.0.webp": "3a082455d916d4d3",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "d83311563d72b057",
+  "MAIN.HudAspectRatioConstraint.1.webp": "911cce979f9cdc70"
  },
  "settings": {
-  "MAIN.HudAspectRatioConstraint": {
-   "kind": "string",
-   "values": [
-    "Auto",
-    "4:3"
-   ],
-   "frameOfValue": {
-    "Auto": 0,
-    "4:3": 1
-   },
-   "stills": [
-    "MAIN.HudAspectRatioConstraint.0.webp",
-    "MAIN.HudAspectRatioConstraint.1.webp"
-   ],
-   "full": [
-    "MAIN.HudAspectRatioConstraint.0.full.webp",
-    "MAIN.HudAspectRatioConstraint.1.full.webp"
-   ],
-   "resolution": [
-    1920,
-    1080
-   ],
-   "version": "20.11.2026.822"
-  },
   "MAIN.FOVFactor": {
    "kind": "float",
    "values": [
@@ -99,6 +75,30 @@
     1080
    ],
    "version": "20.11.2026.822"
+  },
+  "MAIN.HudAspectRatioConstraint": {
+   "kind": "string",
+   "values": [
+    "Auto",
+    "4:3"
+   ],
+   "frameOfValue": {
+    "Auto": 0,
+    "4:3": 1
+   },
+   "stills": [
+    "MAIN.HudAspectRatioConstraint.0.webp",
+    "MAIN.HudAspectRatioConstraint.1.webp"
+   ],
+   "full": [
+    "MAIN.HudAspectRatioConstraint.0.full.webp",
+    "MAIN.HudAspectRatioConstraint.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232"
   }
  }
 }

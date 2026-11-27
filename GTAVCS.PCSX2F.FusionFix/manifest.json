@@ -57,7 +57,11 @@
   "MAIN.HudScale.3.full.webp": "a7bce0e7cb676c1f",
   "MAIN.HudScale.3.webp": "aef3e3b97d0704eb",
   "MAIN.HudScale.4.full.webp": "1133e368682c3acb",
-  "MAIN.HudScale.4.webp": "c4fd6a945b4d3c55"
+  "MAIN.HudScale.4.webp": "c4fd6a945b4d3c55",
+  "MAIN.VehicleLights.0.full.webp": "0e209a15da81f74e",
+  "MAIN.VehicleLights.0.webp": "804db09ed72c6000",
+  "MAIN.VehicleLights.1.full.webp": "84b549d5205299b0",
+  "MAIN.VehicleLights.1.webp": "3965cbda91c0c269"
  },
  "settings": {
   "MAIN.FOVFactor": {
@@ -253,6 +257,30 @@
    "resolution": [
     2091,
     1080
+   ],
+   "version": "2.0"
+  },
+  "MAIN.VehicleLights": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.VehicleLights.0.webp",
+    "MAIN.VehicleLights.1.webp"
+   ],
+   "full": [
+    "MAIN.VehicleLights.0.full.webp",
+    "MAIN.VehicleLights.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1015
    ],
    "version": "2.0"
   }

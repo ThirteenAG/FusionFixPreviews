@@ -1,13 +1,31 @@
 {
  "format": 1,
  "plugin": "SilentHill4.FusionFix",
- "version": "23.11.2026.0047-f26357ec",
+ "version": "25.11.2026.2232",
  "resolution": [
   1920,
   1080
  ],
  "fps": 30,
  "files": {
+  "CAMERA.Camera.0.full.webp": "574203e85530d247",
+  "CAMERA.Camera.0.webp": "bfafe7a2f82850a1",
+  "CAMERA.Camera.1.full.webp": "6cb9acd48ec8ad16",
+  "CAMERA.Camera.1.webp": "4334b0a8e4cd821f",
+  "CAMERA.CameraDistance.0.full.webp": "225651d0e00eae86",
+  "CAMERA.CameraDistance.0.webp": "1699cea109fb27d9",
+  "CAMERA.CameraDistance.1.full.webp": "165df39248b46fca",
+  "CAMERA.CameraDistance.1.webp": "540622fe25412c94",
+  "CAMERA.CameraDistance.2.full.webp": "9cdf084c4ff731e1",
+  "CAMERA.CameraDistance.2.webp": "a8089f0869541fce",
+  "CAMERA.FieldOfView.0.full.webp": "6fe11eef919ae40c",
+  "CAMERA.FieldOfView.0.webp": "63e0f59f05fc831d",
+  "CAMERA.FieldOfView.1.full.webp": "e67b39796d7672df",
+  "CAMERA.FieldOfView.1.webp": "32900c58c0460452",
+  "MAIN.CutsceneBorders.0.full.webp": "f5ad248c032cdbe2",
+  "MAIN.CutsceneBorders.0.webp": "74ee70c9c7c954d8",
+  "MAIN.CutsceneBorders.1.full.webp": "7a62b6ca7ad34c8a",
+  "MAIN.CutsceneBorders.1.webp": "99a31a4109b4a241",
   "MAIN.FOVFactor.0.full.webp": "9280643b4e35700e",
   "MAIN.FOVFactor.0.webp": "221fd6bf7e84c573",
   "MAIN.FOVFactor.1.full.webp": "82d62b4506d61713",
@@ -135,6 +153,106 @@
     1080
    ],
    "version": "23.11.2026.0047-f26357ec"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "3": 1
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232"
+  },
+  "CAMERA.Camera": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "CAMERA.Camera.0.webp",
+    "CAMERA.Camera.1.webp"
+   ],
+   "full": [
+    "CAMERA.Camera.0.full.webp",
+    "CAMERA.Camera.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232"
+  },
+  "CAMERA.FieldOfView": {
+   "kind": "float",
+   "values": [
+    "40",
+    "80"
+   ],
+   "frameOfValue": {
+    "40": 0,
+    "80": 1
+   },
+   "stills": [
+    "CAMERA.FieldOfView.0.webp",
+    "CAMERA.FieldOfView.1.webp"
+   ],
+   "full": [
+    "CAMERA.FieldOfView.0.full.webp",
+    "CAMERA.FieldOfView.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232"
+  },
+  "CAMERA.CameraDistance": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1",
+    "2"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   },
+   "stills": [
+    "CAMERA.CameraDistance.0.webp",
+    "CAMERA.CameraDistance.1.webp",
+    "CAMERA.CameraDistance.2.webp"
+   ],
+   "full": [
+    "CAMERA.CameraDistance.0.full.webp",
+    "CAMERA.CameraDistance.1.full.webp",
+    "CAMERA.CameraDistance.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.11.2026.2232"
   }
  }
 }
