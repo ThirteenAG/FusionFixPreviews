@@ -272,27 +272,19 @@
    "kind": "choice",
    "values": [
     "0",
-    "1",
-    "2",
-    "3"
+    "2"
    ],
    "frameOfValue": {
     "0": 0,
-    "1": 1,
-    "2": 2,
-    "3": 3
+    "2": 2
    },
    "stills": [
     "MAIN.CutsceneBorders.0.webp",
-    "MAIN.CutsceneBorders.1.webp",
-    "MAIN.CutsceneBorders.2.webp",
-    "MAIN.CutsceneBorders.3.webp"
+    "MAIN.CutsceneBorders.2.webp"
    ],
    "full": [
     "MAIN.CutsceneBorders.0.full.webp",
-    "MAIN.CutsceneBorders.1.full.webp",
-    "MAIN.CutsceneBorders.2.full.webp",
-    "MAIN.CutsceneBorders.3.full.webp"
+    "MAIN.CutsceneBorders.2.full.webp"
    ],
    "resolution": [
     1920,
