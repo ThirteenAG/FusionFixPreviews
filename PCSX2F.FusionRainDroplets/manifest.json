@@ -1,37 +1,37 @@
 {
  "format": 1,
  "plugin": "PCSX2F.FusionRainDroplets",
- "version": "2.0",
+ "version": "22.12.2026",
  "resolution": [
   1920,
   1080
  ],
  "fps": 30,
  "files": {
-  "MAIN.DropBlur.0.full.webp": "57ce2961a8e59834",
-  "MAIN.DropBlur.0.webp": "089b4327289d6a6c",
-  "MAIN.DropBlur.1.full.webp": "afa5ee20d4cea106",
-  "MAIN.DropBlur.1.webp": "dc3eabf4a513bcf9",
-  "MAIN.Enabled.0.full.webp": "da6f316fe4151b84",
-  "MAIN.Enabled.0.webp": "551745ae2efe47b6",
-  "MAIN.Enabled.1.full.webp": "b7dfb4bc419789b3",
-  "MAIN.Enabled.1.webp": "b90059d6dfca0edf",
-  "MAIN.MaxDrops.0.full.webp": "3558f11bea875355",
-  "MAIN.MaxDrops.0.webp": "468131bf4e91e46b",
-  "MAIN.MaxDrops.1.full.webp": "ebb1ec7f44026e5a",
-  "MAIN.MaxDrops.1.webp": "316c8d9f2d8e340c",
-  "MAIN.MaxSize.0.full.webp": "a9b7572eb5a56d13",
-  "MAIN.MaxSize.0.webp": "63a26b9d45af2573",
-  "MAIN.MaxSize.1.full.webp": "1eebdc1a204621cd",
-  "MAIN.MaxSize.1.webp": "be5852bfd2f95618",
-  "MAIN.MinSize.0.full.webp": "532b4c9cd98f350c",
-  "MAIN.MinSize.0.webp": "4582ba114ad55f51",
-  "MAIN.MinSize.1.full.webp": "01b5f4eba0f5f91e",
-  "MAIN.MinSize.1.webp": "63557a329e97927a",
-  "MAIN.Refractions.0.full.webp": "03d642e3c4c62f7a",
-  "MAIN.Refractions.0.webp": "e201f0abda030b2c",
-  "MAIN.Refractions.1.full.webp": "9949b6763046c2bf",
-  "MAIN.Refractions.1.webp": "81cb136c9f149ca1"
+  "MAIN.DropBlur.0.full.webp": "40b56ba3094a7a6c",
+  "MAIN.DropBlur.0.webp": "6ae1ae05994707ba",
+  "MAIN.DropBlur.1.full.webp": "69cdd9825a4888ea",
+  "MAIN.DropBlur.1.webp": "de9b213865342ead",
+  "MAIN.Enabled.0.full.webp": "7040145beb96077c",
+  "MAIN.Enabled.0.webp": "90d4680e3fdf0b8c",
+  "MAIN.Enabled.1.full.webp": "c147f7fa856d9750",
+  "MAIN.Enabled.1.webp": "328c27e28bc53124",
+  "MAIN.MaxDrops.0.full.webp": "14f95a48a3d3031c",
+  "MAIN.MaxDrops.0.webp": "d3551223b920ca9b",
+  "MAIN.MaxDrops.1.full.webp": "c725138f63867e5f",
+  "MAIN.MaxDrops.1.webp": "016637b1762ef4ec",
+  "MAIN.MaxSize.0.full.webp": "f7636350328e6e9f",
+  "MAIN.MaxSize.0.webp": "e3c418a86ff17217",
+  "MAIN.MaxSize.1.full.webp": "0fd5722ffdc07e15",
+  "MAIN.MaxSize.1.webp": "4f6d76874da74cf0",
+  "MAIN.MinSize.0.full.webp": "d87cc53802fba793",
+  "MAIN.MinSize.0.webp": "6d84bd2c3d3be4f6",
+  "MAIN.MinSize.1.full.webp": "51b176d968ea7b2e",
+  "MAIN.MinSize.1.webp": "146ddfc5b0977459",
+  "MAIN.Refractions.0.full.webp": "5786835db1d4a3f3",
+  "MAIN.Refractions.0.webp": "afb684a518c4a7f2",
+  "MAIN.Refractions.1.full.webp": "f15e36cf96b204d6",
+  "MAIN.Refractions.1.webp": "cb6cafa6fa8d7781"
  },
  "settings": {
   "MAIN.Enabled": {
@@ -56,7 +56,7 @@
     1920,
     1080
    ],
-   "version": "2.0"
+   "version": "22.12.2026"
   },
   "MAIN.MinSize": {
    "kind": "int",
@@ -80,7 +80,7 @@
     1920,
     1080
    ],
-   "version": "2.0"
+   "version": "22.12.2026"
   },
   "MAIN.MaxSize": {
    "kind": "int",
@@ -104,7 +104,7 @@
     1920,
     1080
    ],
-   "version": "2.0"
+   "version": "22.12.2026"
   },
   "MAIN.MaxDrops": {
    "kind": "int",
@@ -128,7 +128,7 @@
     1920,
     1080
    ],
-   "version": "2.0"
+   "version": "22.12.2026"
   },
   "MAIN.Refractions": {
    "kind": "bool",
@@ -152,7 +152,7 @@
     1920,
     1080
    ],
-   "version": "2.0"
+   "version": "22.12.2026"
   },
   "MAIN.DropBlur": {
    "kind": "float",
@@ -176,7 +176,7 @@
     1920,
     1080
    ],
-   "version": "2.0"
+   "version": "22.12.2026"
   }
  }
 }
