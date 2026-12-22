@@ -1,33 +1,57 @@
 {
  "format": 1,
  "plugin": "DriverParallelLines.FusionRainDroplets",
- "version": "10.11.2026.1049",
+ "version": "22.12.2026.1643",
  "resolution": [
   1920,
   1080
  ],
  "fps": 30,
  "files": {
-  "MAIN.DropBlur.0.full.webp": "50427cffc28515e4",
-  "MAIN.DropBlur.0.webp": "299d27706f4e0046",
-  "MAIN.DropBlur.1.full.webp": "22911eba787a1c4e",
-  "MAIN.DropBlur.1.webp": "676eb5ef8da76202",
-  "MAIN.Enabled.0.full.webp": "730819bb060e6da1",
-  "MAIN.Enabled.0.webp": "771559f2f0531f7b",
-  "MAIN.Enabled.1.full.webp": "00b66f764eb13feb",
-  "MAIN.Enabled.1.webp": "e2181d878088923e",
-  "MAIN.MaxSize.0.full.webp": "32de5d1b5066732c",
-  "MAIN.MaxSize.0.webp": "9c597365b8cb6cfd",
-  "MAIN.MaxSize.1.full.webp": "0152ca40979137d2",
-  "MAIN.MaxSize.1.webp": "ef188012c56a381a",
-  "MAIN.MaxSize.2.full.webp": "8057a175398b2e67",
-  "MAIN.MaxSize.2.webp": "713032daa106db56",
-  "MAIN.MinSize.0.full.webp": "64588ce654c39702",
-  "MAIN.MinSize.0.webp": "bd0e56337bca56ed",
-  "MAIN.MinSize.1.full.webp": "d343c6e9bfebf990",
-  "MAIN.MinSize.1.webp": "8ab6b2e196f317ee"
+  "MAIN.DropBlur.0.full.webp": "853a695d5a9cb1aa",
+  "MAIN.DropBlur.0.webp": "fb0ada932cb12b39",
+  "MAIN.DropBlur.1.full.webp": "e248e2a7af81075a",
+  "MAIN.DropBlur.1.webp": "6352333f1b730bc3",
+  "MAIN.Enabled.0.full.webp": "73e67111bd9013ad",
+  "MAIN.Enabled.0.webp": "557edc493dc6bc28",
+  "MAIN.Enabled.1.full.webp": "c1f02c18408168d0",
+  "MAIN.Enabled.1.webp": "55558ecb346e699e",
+  "MAIN.MaxSize.0.full.webp": "58746dfa9e572a59",
+  "MAIN.MaxSize.0.webp": "40e1af492c7c3cda",
+  "MAIN.MaxSize.1.full.webp": "8691a4a2f75792fa",
+  "MAIN.MaxSize.1.webp": "c711c8784019bc44",
+  "MAIN.MaxSize.2.full.webp": "d274daa55c3685ef",
+  "MAIN.MaxSize.2.webp": "d0b616f421fc0c33",
+  "MAIN.MinSize.0.full.webp": "fb20a593a545f33c",
+  "MAIN.MinSize.0.webp": "59140c0f1d24ee97",
+  "MAIN.MinSize.1.full.webp": "6d26fe5efd4337ca",
+  "MAIN.MinSize.1.webp": "3f65484c76d970a1"
  },
  "settings": {
+  "MAIN.Enabled": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.Enabled.0.webp",
+    "MAIN.Enabled.1.webp"
+   ],
+   "full": [
+    "MAIN.Enabled.0.full.webp",
+    "MAIN.Enabled.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "22.12.2026.1643"
+  },
   "MAIN.MinSize": {
    "kind": "int",
    "values": [
@@ -50,7 +74,7 @@
     1920,
     1080
    ],
-   "version": "10.11.2026.1049"
+   "version": "22.12.2026.1643"
   },
   "MAIN.MaxSize": {
    "kind": "int",
@@ -78,31 +102,7 @@
     1920,
     1080
    ],
-   "version": "10.11.2026.1049"
-  },
-  "MAIN.Enabled": {
-   "kind": "bool",
-   "values": [
-    "0",
-    "1"
-   ],
-   "frameOfValue": {
-    "0": 0,
-    "1": 1
-   },
-   "stills": [
-    "MAIN.Enabled.0.webp",
-    "MAIN.Enabled.1.webp"
-   ],
-   "full": [
-    "MAIN.Enabled.0.full.webp",
-    "MAIN.Enabled.1.full.webp"
-   ],
-   "resolution": [
-    1920,
-    1080
-   ],
-   "version": "10.11.2026.1049"
+   "version": "22.12.2026.1643"
   },
   "MAIN.DropBlur": {
    "kind": "float",
@@ -126,7 +126,7 @@
     1920,
     1080
    ],
-   "version": "10.11.2026.1049"
+   "version": "22.12.2026.1643"
   }
  }
 }
