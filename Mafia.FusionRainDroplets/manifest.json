@@ -1,61 +1,45 @@
 {
  "format": 1,
  "plugin": "Mafia.FusionRainDroplets",
- "version": "10.11.2026.1257",
+ "version": "22.12.2026.f6abafd",
  "resolution": [
   1920,
   1080
  ],
  "fps": 30,
  "files": {
-  "BONUS.EnableSnow.0.full.webp": "a32550da1fe47744",
-  "BONUS.EnableSnow.0.webp": "4a2a5d0c240b5efb",
-  "BONUS.EnableSnow.1.full.webp": "549654ce614c8dab",
-  "BONUS.EnableSnow.1.webp": "3343e4100bece312",
-  "MAIN.DropBlur.0.full.webp": "62d78c1e878882c6",
-  "MAIN.DropBlur.0.webp": "9c41453a7364eb2f",
-  "MAIN.DropBlur.1.full.webp": "4ebeb02d37d64979",
-  "MAIN.DropBlur.1.webp": "cfed7e802591d0c3",
-  "MAIN.DropBlur.2.full.webp": "4adfa48f2ec85474",
-  "MAIN.DropBlur.2.webp": "ddbabf3de6213ee8",
-  "MAIN.Enabled.0.full.webp": "4209b6574fbd8c59",
-  "MAIN.Enabled.0.webp": "163fb6c112b61879",
-  "MAIN.Enabled.1.full.webp": "2b81a5059d49e54f",
-  "MAIN.Enabled.1.webp": "74bde820b80dbe4f",
-  "MAIN.MaxDrops.0.full.webp": "eeb16b2579531384",
-  "MAIN.MaxDrops.0.webp": "8695e280e10e2b32",
-  "MAIN.MaxDrops.1.full.webp": "6b1514452db81c70",
-  "MAIN.MaxDrops.1.webp": "8cc06c2b081ba679",
-  "MAIN.MaxDrops.2.full.webp": "53d70d84380a03b5",
-  "MAIN.MaxDrops.2.webp": "1aab5e20edf413ca",
-  "MAIN.MaxSize.0.full.webp": "e5caa67f923885b0",
-  "MAIN.MaxSize.0.webp": "d60850b68023b465",
-  "MAIN.MaxSize.1.full.webp": "7aa9f4b786095c3a",
-  "MAIN.MaxSize.1.webp": "41e0d0591229ca69",
-  "MAIN.MaxSize.2.full.webp": "f9377398ee34a0bf",
-  "MAIN.MaxSize.2.webp": "9ea8d06394bca7d0",
-  "MAIN.MinSize.0.full.webp": "8b5974fe1f78a54d",
-  "MAIN.MinSize.0.webp": "b0a47fb9ff001fa3",
-  "MAIN.MinSize.1.full.webp": "5e8e833210b8d8ad",
-  "MAIN.MinSize.1.webp": "5fa68f6d3ef8d817",
-  "MAIN.MinSize.2.full.webp": "8fde77eea7858f49",
-  "MAIN.MinSize.2.webp": "6ec4744587428062",
-  "MAIN.Refractions.0.full.webp": "03b4239045948234",
-  "MAIN.Refractions.0.webp": "557c8a6c93d26e36",
-  "MAIN.Refractions.1.full.webp": "12c2563698d912e8",
-  "MAIN.Refractions.1.webp": "1f0ae8e81931e9dd",
-  "SNOW.Amount.0.full.webp": "c3018f88f5bec7d5",
-  "SNOW.Amount.0.webp": "a1cdac3958596f16",
-  "SNOW.Amount.1.full.webp": "bdd69c64e6cf27a2",
-  "SNOW.Amount.1.webp": "2d33a91782379b7e",
-  "SNOW.Amount.2.full.webp": "0a43e4cf33b877a3",
-  "SNOW.Amount.2.webp": "faa54079620dc08b",
-  "SNOW.Size.0.full.webp": "5328b240183145f9",
-  "SNOW.Size.0.webp": "84d3b0d3889f1ba2",
-  "SNOW.Size.1.full.webp": "45d2e6125e8dd888",
-  "SNOW.Size.1.webp": "4df47842680ea81b",
-  "SNOW.Size.2.full.webp": "ec2986066ed3d2b6",
-  "SNOW.Size.2.webp": "565e2f3af5502ac3"
+  "MAIN.DropBlur.0.full.webp": "c9d6b179beaea040",
+  "MAIN.DropBlur.0.webp": "9476a70032320397",
+  "MAIN.DropBlur.1.full.webp": "f02b8ef4c410e73c",
+  "MAIN.DropBlur.1.webp": "15116a8c5ebc6c7c",
+  "MAIN.DropBlur.2.full.webp": "2283ed0752e05106",
+  "MAIN.DropBlur.2.webp": "236326c0b09ec7d4",
+  "MAIN.Enabled.0.full.webp": "bbe03adf545704d2",
+  "MAIN.Enabled.0.webp": "9aba128a88022b23",
+  "MAIN.Enabled.1.full.webp": "c7a8dccc81b7c483",
+  "MAIN.Enabled.1.webp": "74bb8cdf3b97d933",
+  "MAIN.MaxDrops.0.full.webp": "8d9c482986c18565",
+  "MAIN.MaxDrops.0.webp": "451d10684e16d8b2",
+  "MAIN.MaxDrops.1.full.webp": "6fee49ba00886ccd",
+  "MAIN.MaxDrops.1.webp": "303201dbc4f98d71",
+  "MAIN.MaxDrops.2.full.webp": "4ce4891a1211e51c",
+  "MAIN.MaxDrops.2.webp": "9c393e00c161a3ac",
+  "MAIN.MaxSize.0.full.webp": "681f86bac2d491ee",
+  "MAIN.MaxSize.0.webp": "ec7c5d32cfbd3684",
+  "MAIN.MaxSize.1.full.webp": "8a09c70cf3ca5af6",
+  "MAIN.MaxSize.1.webp": "0f9961158601dcde",
+  "MAIN.MaxSize.2.full.webp": "a099113059f728e5",
+  "MAIN.MaxSize.2.webp": "cf456ef291043343",
+  "MAIN.MinSize.0.full.webp": "5c3dbc986f11e768",
+  "MAIN.MinSize.0.webp": "54c96c83c8858606",
+  "MAIN.MinSize.1.full.webp": "d1c5e948ca1ceccf",
+  "MAIN.MinSize.1.webp": "dc7ab93e594fe97a",
+  "MAIN.MinSize.2.full.webp": "c1b44e5d16282857",
+  "MAIN.MinSize.2.webp": "00bd3db77635318e",
+  "MAIN.Refractions.0.full.webp": "b31a4ec2c31b8fb1",
+  "MAIN.Refractions.0.webp": "10dc710ff63cd492",
+  "MAIN.Refractions.1.full.webp": "97ae91b3a634f6bb",
+  "MAIN.Refractions.1.webp": "4d1c3311ea277d3b"
  },
  "settings": {
   "MAIN.Enabled": {
@@ -79,8 +63,7 @@
    "resolution": [
     1920,
     1080
-   ],
-   "version": "10.11.2026.1257"
+   ]
   },
   "MAIN.MinSize": {
    "kind": "int",
@@ -107,8 +90,7 @@
    "resolution": [
     1920,
     1080
-   ],
-   "version": "10.11.2026.1257"
+   ]
   },
   "MAIN.MaxSize": {
    "kind": "int",
@@ -135,8 +117,7 @@
    "resolution": [
     1920,
     1080
-   ],
-   "version": "10.11.2026.1257"
+   ]
   },
   "MAIN.MaxDrops": {
    "kind": "int",
@@ -163,8 +144,7 @@
    "resolution": [
     1920,
     1080
-   ],
-   "version": "10.11.2026.1257"
+   ]
   },
   "MAIN.Refractions": {
    "kind": "bool",
@@ -187,8 +167,7 @@
    "resolution": [
     1920,
     1080
-   ],
-   "version": "10.11.2026.1257"
+   ]
   },
   "MAIN.DropBlur": {
    "kind": "float",
@@ -215,88 +194,7 @@
    "resolution": [
     1920,
     1080
-   ],
-   "version": "10.11.2026.1257"
-  },
-  "BONUS.EnableSnow": {
-   "kind": "bool",
-   "values": [
-    "0",
-    "1"
-   ],
-   "frameOfValue": {
-    "0": 0,
-    "1": 1
-   },
-   "stills": [
-    "BONUS.EnableSnow.0.webp",
-    "BONUS.EnableSnow.1.webp"
-   ],
-   "full": [
-    "BONUS.EnableSnow.0.full.webp",
-    "BONUS.EnableSnow.1.full.webp"
-   ],
-   "resolution": [
-    1920,
-    1080
-   ],
-   "version": "10.11.2026.1257"
-  },
-  "SNOW.Size": {
-   "kind": "float",
-   "values": [
-    "0.1",
-    "1.0",
-    "2.0"
-   ],
-   "frameOfValue": {
-    "0.1": 0,
-    "1.0": 1,
-    "2.0": 2
-   },
-   "stills": [
-    "SNOW.Size.0.webp",
-    "SNOW.Size.1.webp",
-    "SNOW.Size.2.webp"
-   ],
-   "full": [
-    "SNOW.Size.0.full.webp",
-    "SNOW.Size.1.full.webp",
-    "SNOW.Size.2.full.webp"
-   ],
-   "resolution": [
-    1920,
-    1080
-   ],
-   "version": "10.11.2026.1257"
-  },
-  "SNOW.Amount": {
-   "kind": "float",
-   "values": [
-    "0.0",
-    "1.0",
-    "4.0"
-   ],
-   "frameOfValue": {
-    "0.0": 0,
-    "1.0": 1,
-    "4.0": 2
-   },
-   "stills": [
-    "SNOW.Amount.0.webp",
-    "SNOW.Amount.1.webp",
-    "SNOW.Amount.2.webp"
-   ],
-   "full": [
-    "SNOW.Amount.0.full.webp",
-    "SNOW.Amount.1.full.webp",
-    "SNOW.Amount.2.full.webp"
-   ],
-   "resolution": [
-    1920,
-    1080
-   ],
-   "version": "10.11.2026.1257"
+   ]
   }
  }
 }
