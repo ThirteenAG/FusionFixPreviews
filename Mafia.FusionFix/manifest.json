@@ -8,6 +8,14 @@
  ],
  "fps": 30,
  "files": {
+  "CAMERA.FreeCamera.0.full.webp": "4ce04fcc936c8f1d",
+  "CAMERA.FreeCamera.0.webp": "5f43958a6f11915d",
+  "CAMERA.FreeCamera.1.full.webp": "35814bd32ce53961",
+  "CAMERA.FreeCamera.1.webp": "b07aa5941b1cd5a2",
+  "CAMERA.FreeCameraOnFoot.0.full.webp": "f42bdb44175ed293",
+  "CAMERA.FreeCameraOnFoot.0.webp": "ef0c7bb84d431c9c",
+  "CAMERA.FreeCameraOnFoot.1.full.webp": "d24ac9f28a95bc1a",
+  "CAMERA.FreeCameraOnFoot.1.webp": "d7cb8877487f5801",
   "GRAPHICS.AntiAliasing.0.full.webp": "a13c899e9f9a8b07",
   "GRAPHICS.AntiAliasing.0.webp": "6872107da852ce03",
   "GRAPHICS.AntiAliasing.1.full.webp": "3115fccb69b85dcb",
@@ -383,6 +391,54 @@
     600
    ],
    "version": "19.11.2026.1401"
+  },
+  "CAMERA.FreeCameraOnFoot": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "CAMERA.FreeCameraOnFoot.0.webp",
+    "CAMERA.FreeCameraOnFoot.1.webp"
+   ],
+   "full": [
+    "CAMERA.FreeCameraOnFoot.0.full.webp",
+    "CAMERA.FreeCameraOnFoot.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "24.12.2026"
+  },
+  "CAMERA.FreeCamera": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "CAMERA.FreeCamera.0.webp",
+    "CAMERA.FreeCamera.1.webp"
+   ],
+   "full": [
+    "CAMERA.FreeCamera.0.full.webp",
+    "CAMERA.FreeCamera.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "24.12.2026"
   }
  }
 }
