@@ -1,0 +1,116 @@
+{
+ "format": 1,
+ "plugin": "SleepingDogs.FusionFix",
+ "version": "23.12.2026",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "MAIN.CutsceneBorders.0.full.webp": "30bfa68f5d675b8f",
+  "MAIN.CutsceneBorders.0.webp": "3f370f5cabb63046",
+  "MAIN.CutsceneBorders.1.full.webp": "9af639acc8796442",
+  "MAIN.CutsceneBorders.1.webp": "761c343a49ba9bf8",
+  "MAIN.FOVFactor.0.full.webp": "6e0bc66bdfe5afad",
+  "MAIN.FOVFactor.0.webp": "5d7ad532f7844d75",
+  "MAIN.FOVFactor.1.full.webp": "c74d4b417fda8f23",
+  "MAIN.FOVFactor.1.webp": "ece174ee1752bb72",
+  "MAIN.FOVFactor.2.full.webp": "eef9be3295536a67",
+  "MAIN.FOVFactor.2.webp": "15549d844165a34b",
+  "MAIN.FOVFactor.3.full.webp": "14ed1997856d5138",
+  "MAIN.FOVFactor.3.webp": "b61f13a0787e25f1",
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "1c47b46d5910e0ee",
+  "MAIN.HudAspectRatioConstraint.0.webp": "bb7fa0dff4724965",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "778105cce43a528f",
+  "MAIN.HudAspectRatioConstraint.1.webp": "cd2111e8f44f3f0f",
+  "MAIN.HudAspectRatioConstraint.2.full.webp": "4188037f3b60cb63",
+  "MAIN.HudAspectRatioConstraint.2.webp": "675468995b6d2b6b"
+ },
+ "settings": {
+  "MAIN.FOVFactor": {
+   "kind": "float",
+   "values": [
+    "0.7",
+    "1",
+    "1.3",
+    "1.6"
+   ],
+   "frameOfValue": {
+    "1": 1,
+    "0.7": 0,
+    "1.3": 2,
+    "1.6": 3
+   },
+   "stills": [
+    "MAIN.FOVFactor.0.webp",
+    "MAIN.FOVFactor.1.webp",
+    "MAIN.FOVFactor.2.webp",
+    "MAIN.FOVFactor.3.webp"
+   ],
+   "full": [
+    "MAIN.FOVFactor.0.full.webp",
+    "MAIN.FOVFactor.1.full.webp",
+    "MAIN.FOVFactor.2.full.webp",
+    "MAIN.FOVFactor.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "23.12.2026"
+  },
+  "MAIN.HudAspectRatioConstraint": {
+   "kind": "string",
+   "values": [
+    "Auto",
+    "21:9",
+    "16:9"
+   ],
+   "frameOfValue": {
+    "Auto": 0,
+    "21:9": 1,
+    "16:9": 2
+   },
+   "stills": [
+    "MAIN.HudAspectRatioConstraint.0.webp",
+    "MAIN.HudAspectRatioConstraint.1.webp",
+    "MAIN.HudAspectRatioConstraint.2.webp"
+   ],
+   "full": [
+    "MAIN.HudAspectRatioConstraint.0.full.webp",
+    "MAIN.HudAspectRatioConstraint.1.full.webp",
+    "MAIN.HudAspectRatioConstraint.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ],
+   "version": "23.12.2026"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "2"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "2": 1
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ],
+   "version": "23.12.2026"
+  }
+ }
+}
