@@ -1,0 +1,41 @@
+{
+ "format": 1,
+ "plugin": "SleepingDogs.FusionRainDroplets",
+ "version": "23.12.2026.1614",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "MAIN.Enabled.0.full.webp": "3b2cf37696db8422",
+  "MAIN.Enabled.0.webp": "3961c0050b4c0e49",
+  "MAIN.Enabled.1.full.webp": "ed615b680c8d00dc",
+  "MAIN.Enabled.1.webp": "27f07e38a80e65be"
+ },
+ "settings": {
+  "MAIN.Enabled": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.Enabled.0.webp",
+    "MAIN.Enabled.1.webp"
+   ],
+   "full": [
+    "MAIN.Enabled.0.full.webp",
+    "MAIN.Enabled.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ]
+  }
+ }
+}
