@@ -1,0 +1,54 @@
+{
+ "format": 1,
+ "plugin": "WatchDogs.FusionFix",
+ "version": "24.12.2026",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "GRAPHICS.AnisotropicFiltering.0.full.webp": "7c13d08de6d565c0",
+  "GRAPHICS.AnisotropicFiltering.0.webp": "dfa5d81e7919eebd",
+  "GRAPHICS.AnisotropicFiltering.1.full.webp": "15aca250ab1fc2db",
+  "GRAPHICS.AnisotropicFiltering.1.webp": "8c82c7fa8df0b03f",
+  "GRAPHICS.AnisotropicFiltering.2.full.webp": "57d1c181303fa1cf",
+  "GRAPHICS.AnisotropicFiltering.2.webp": "02cd93160596afdd",
+  "GRAPHICS.AnisotropicFiltering.3.full.webp": "46466e14f573bd81",
+  "GRAPHICS.AnisotropicFiltering.3.webp": "34038f44f131a732"
+ },
+ "settings": {
+  "GRAPHICS.AnisotropicFiltering": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "4",
+    "8",
+    "16"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "4": 1,
+    "8": 2,
+    "16": 3
+   },
+   "stills": [
+    "GRAPHICS.AnisotropicFiltering.0.webp",
+    "GRAPHICS.AnisotropicFiltering.1.webp",
+    "GRAPHICS.AnisotropicFiltering.2.webp",
+    "GRAPHICS.AnisotropicFiltering.3.webp"
+   ],
+   "full": [
+    "GRAPHICS.AnisotropicFiltering.0.full.webp",
+    "GRAPHICS.AnisotropicFiltering.1.full.webp",
+    "GRAPHICS.AnisotropicFiltering.2.full.webp",
+    "GRAPHICS.AnisotropicFiltering.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "24.12.2026"
+  }
+ }
+}
