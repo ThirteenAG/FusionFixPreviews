@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "plugin": "MafiaLodLights",
+ "version": "24.12.2026",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "LIGHTS.DistantLightRange.0.full.webp": "b825358ac12d2103",
+  "LIGHTS.DistantLightRange.0.webp": "ddf4a0a0e0b6059b",
+  "LIGHTS.DistantLightRange.1.full.webp": "e8bd896c416039f7",
+  "LIGHTS.DistantLightRange.1.webp": "4d0e8716d8f8e302",
+  "LIGHTS.DistantLightRange.2.full.webp": "4ff5d9d599e6c604",
+  "LIGHTS.DistantLightRange.2.webp": "abaa14dead7ccf93",
+  "LIGHTS.DistantLightSize.0.full.webp": "4ed6320709fbcc9e",
+  "LIGHTS.DistantLightSize.0.webp": "bffbb831f40a7d6b",
+  "LIGHTS.DistantLightSize.1.full.webp": "0e4c7fb453ea98c7",
+  "LIGHTS.DistantLightSize.1.webp": "190af4e987b70f52",
+  "LIGHTS.DistantLightSize.2.full.webp": "f073b71056551574",
+  "LIGHTS.DistantLightSize.2.webp": "b9bcf4d9059f5e57",
+  "LIGHTS.DistantLights.0.full.webp": "d753fc4b2dc46c60",
+  "LIGHTS.DistantLights.0.webp": "41cd54ff5af09fdf",
+  "LIGHTS.DistantLights.1.full.webp": "c7b352018ea2a455",
+  "LIGHTS.DistantLights.1.webp": "82eeff77ae650081",
+  "LIGHTS.DistantTraffic.0.full.webp": "48c0f72e4997793f",
+  "LIGHTS.DistantTraffic.0.webp": "2329a7a52ea7aa84",
+  "LIGHTS.DistantTraffic.1.full.webp": "74754e6fdf4a9247",
+  "LIGHTS.DistantTraffic.1.webp": "35618395105b3b13",
+  "LIGHTS.DistantTraffic.2.full.webp": "4710fd2b9681b19f",
+  "LIGHTS.DistantTraffic.2.webp": "43e257e520aaeb5e",
+  "LIGHTS.TrafficLights.0.full.webp": "dc702ce57749aa73",
+  "LIGHTS.TrafficLights.0.webp": "714a7cfda2227815",
+  "LIGHTS.TrafficLights.1.full.webp": "4b94986a8743769d",
+  "LIGHTS.TrafficLights.1.webp": "9c4cba0a7ddb3da5"
+ },
+ "settings": {
+  "LIGHTS.DistantLights": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "LIGHTS.DistantLights.0.webp",
+    "LIGHTS.DistantLights.1.webp"
+   ],
+   "full": [
+    "LIGHTS.DistantLights.0.full.webp",
+    "LIGHTS.DistantLights.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "24.12.2026"
+  },
+  "LIGHTS.TrafficLights": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "LIGHTS.TrafficLights.0.webp",
+    "LIGHTS.TrafficLights.1.webp"
+   ],
+   "full": [
+    "LIGHTS.TrafficLights.0.full.webp",
+    "LIGHTS.TrafficLights.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "24.12.2026"
+  },
+  "LIGHTS.DistantTraffic": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1",
+    "2"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+   },
+   "stills": [
+    "LIGHTS.DistantTraffic.0.webp",
+    "LIGHTS.DistantTraffic.1.webp",
+    "LIGHTS.DistantTraffic.2.webp"
+   ],
+   "full": [
+    "LIGHTS.DistantTraffic.0.full.webp",
+    "LIGHTS.DistantTraffic.1.full.webp",
+    "LIGHTS.DistantTraffic.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "24.12.2026"
+  },
+  "LIGHTS.DistantLightSize": {
+   "kind": "float",
+   "values": [
+    "0.5",
+    "1",
+    "2"
+   ],
+   "frameOfValue": {
+    "1": 1,
+    "2": 2,
+    "0.5": 0
+   },
+   "stills": [
+    "LIGHTS.DistantLightSize.0.webp",
+    "LIGHTS.DistantLightSize.1.webp",
+    "LIGHTS.DistantLightSize.2.webp"
+   ],
+   "full": [
+    "LIGHTS.DistantLightSize.0.full.webp",
+    "LIGHTS.DistantLightSize.1.full.webp",
+    "LIGHTS.DistantLightSize.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "24.12.2026"
+  },
+  "LIGHTS.DistantLightRange": {
+   "kind": "float",
+   "values": [
+    "0.25",
+    "0.5",
+    "1"
+   ],
+   "frameOfValue": {
+    "1": 2,
+    "0.25": 0,
+    "0.5": 1
+   },
+   "stills": [
+    "LIGHTS.DistantLightRange.0.webp",
+    "LIGHTS.DistantLightRange.1.webp",
+    "LIGHTS.DistantLightRange.2.webp"
+   ],
+   "full": [
+    "LIGHTS.DistantLightRange.0.full.webp",
+    "LIGHTS.DistantLightRange.1.full.webp",
+    "LIGHTS.DistantLightRange.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "24.12.2026"
+  }
+ }
+}
