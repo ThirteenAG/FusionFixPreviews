@@ -26,6 +26,10 @@
   "MAIN.GamepadIcons.2.webp": "24d5b4039f78daf8",
   "MAIN.GamepadIcons.3.full.webp": "80ceb290185dd71e",
   "MAIN.GamepadIcons.3.webp": "7367b4388393fc2b",
+  "MAIN.HideInputMessage.0.full.webp": "812d16a2506afe3b",
+  "MAIN.HideInputMessage.0.webp": "9b689942cf129457",
+  "MAIN.HideInputMessage.1.full.webp": "75a6a1e7c9fa526b",
+  "MAIN.HideInputMessage.1.webp": "f503c5696624a751",
   "MAIN.HudAspectRatioConstraint.0.full.webp": "5d6e182536259602",
   "MAIN.HudAspectRatioConstraint.0.webp": "067eea39445556c1",
   "MAIN.HudAspectRatioConstraint.1.full.webp": "f051728ace90a6ad",
@@ -129,6 +133,30 @@
     1080
    ],
    "version": "9.11.2026.2247"
+  },
+  "MAIN.HideInputMessage": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.HideInputMessage.0.webp",
+    "MAIN.HideInputMessage.1.webp"
+   ],
+   "full": [
+    "MAIN.HideInputMessage.0.full.webp",
+    "MAIN.HideInputMessage.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "24.12.2026"
   }
  }
 }
