@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "Mafia.FusionFix",
- "version": "19.11.2026.1401",
+ "version": "25.12.2026",
  "resolution": [
   1600,
   600
@@ -78,6 +78,10 @@
   "MAIN.HudAspectRatioConstraint.3.webp": "280f9d45bbde1261",
   "MAIN.HudAspectRatioConstraint.4.full.webp": "c80c41de68013224",
   "MAIN.HudAspectRatioConstraint.4.webp": "6c7899c383eccf47",
+  "MAIN.IncreasedCutsceneFOV.0.full.webp": "456503c0f093f6ed",
+  "MAIN.IncreasedCutsceneFOV.0.webp": "bd584ac7ce619193",
+  "MAIN.IncreasedCutsceneFOV.1.full.webp": "674d0f7b7da1640a",
+  "MAIN.IncreasedCutsceneFOV.1.webp": "7bc7f371b1c1d796",
   "WIDESCREEN.WidescreenMap.0.full.webp": "edbb250961c452ef",
   "WIDESCREEN.WidescreenMap.0.webp": "da08730347003e33",
   "WIDESCREEN.WidescreenMap.1.full.webp": "aff31525ad98e0b9",
@@ -439,6 +443,30 @@
     1080
    ],
    "version": "24.12.2026"
+  },
+  "MAIN.IncreasedCutsceneFOV": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.IncreasedCutsceneFOV.0.webp",
+    "MAIN.IncreasedCutsceneFOV.1.webp"
+   ],
+   "full": [
+    "MAIN.IncreasedCutsceneFOV.0.full.webp",
+    "MAIN.IncreasedCutsceneFOV.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.12.2026"
   }
  }
 }
