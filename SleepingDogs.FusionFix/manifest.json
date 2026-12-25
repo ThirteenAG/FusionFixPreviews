@@ -1,13 +1,21 @@
 {
  "format": 1,
  "plugin": "SleepingDogs.FusionFix",
- "version": "23.12.2026",
+ "version": "25.12.2026",
  "resolution": [
   1920,
   1080
  ],
  "fps": 30,
  "files": {
+  "GRAPHICS.AnisotropicFiltering.0.full.webp": "64832085704718c6",
+  "GRAPHICS.AnisotropicFiltering.0.webp": "ceb05f5f831a88f7",
+  "GRAPHICS.AnisotropicFiltering.1.full.webp": "64832085704718c6",
+  "GRAPHICS.AnisotropicFiltering.1.webp": "ceb05f5f831a88f7",
+  "GRAPHICS.AnisotropicFiltering.2.full.webp": "a65d0708f2ceafd3",
+  "GRAPHICS.AnisotropicFiltering.2.webp": "5af8143dc42566a6",
+  "GRAPHICS.AnisotropicFiltering.3.full.webp": "057ffddcd2e81c30",
+  "GRAPHICS.AnisotropicFiltering.3.webp": "fb960fcc8ffa4156",
   "MAIN.CutsceneBorders.0.full.webp": "30bfa68f5d675b8f",
   "MAIN.CutsceneBorders.0.webp": "3f370f5cabb63046",
   "MAIN.CutsceneBorders.1.full.webp": "9af639acc8796442",
@@ -111,6 +119,38 @@
     540
    ],
    "version": "23.12.2026"
+  },
+  "GRAPHICS.AnisotropicFiltering": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "4",
+    "8",
+    "16"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "4": 1,
+    "8": 2,
+    "16": 3
+   },
+   "stills": [
+    "GRAPHICS.AnisotropicFiltering.0.webp",
+    "GRAPHICS.AnisotropicFiltering.1.webp",
+    "GRAPHICS.AnisotropicFiltering.2.webp",
+    "GRAPHICS.AnisotropicFiltering.3.webp"
+   ],
+   "full": [
+    "GRAPHICS.AnisotropicFiltering.0.full.webp",
+    "GRAPHICS.AnisotropicFiltering.1.full.webp",
+    "GRAPHICS.AnisotropicFiltering.2.full.webp",
+    "GRAPHICS.AnisotropicFiltering.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "25.12.2026"
   }
  }
 }
