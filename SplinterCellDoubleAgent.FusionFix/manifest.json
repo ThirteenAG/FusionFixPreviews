@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "SplinterCellDoubleAgent.FusionFix",
- "version": "25.12.2026",
+ "version": "26.12.2026",
  "resolution": [
   1600,
   600
@@ -34,10 +34,10 @@
   "GRAPHICS.ConsoleGamma.0.webp": "931bd04fbb2ccbc8",
   "GRAPHICS.ConsoleGamma.1.full.webp": "9f7cfc952c48df09",
   "GRAPHICS.ConsoleGamma.1.webp": "07c5d9a2d6d95cf4",
-  "GRAPHICS.ConsoleLighting.0.full.webp": "05d38f29e2aa34b5",
-  "GRAPHICS.ConsoleLighting.0.webp": "59aeeef815f171c0",
-  "GRAPHICS.ConsoleLighting.1.full.webp": "c7c29e6e367ebda9",
-  "GRAPHICS.ConsoleLighting.1.webp": "80290b1098a28b46",
+  "GRAPHICS.ConsoleLighting.0.full.webp": "3fcdc7204ff7ac16",
+  "GRAPHICS.ConsoleLighting.0.webp": "91a4b3d191d0de64",
+  "GRAPHICS.ConsoleLighting.1.full.webp": "46ee5fd4de58ed8d",
+  "GRAPHICS.ConsoleLighting.1.webp": "1d93dcec6fe802e0",
   "GRAPHICS.GlowResolutionMultiplier.0.full.webp": "fa40a8859aa9f24d",
   "GRAPHICS.GlowResolutionMultiplier.0.webp": "03b7d31baf592977",
   "GRAPHICS.GlowResolutionMultiplier.1.full.webp": "a6e89e33469f3186",
@@ -374,7 +374,7 @@
     1920,
     1080
    ],
-   "version": "25.12.2026"
+   "version": "26.12.2026"
   },
   "GRAPHICS.ScopeVisionMode": {
    "kind": "bool",
