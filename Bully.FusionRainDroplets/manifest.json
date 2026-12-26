@@ -1,0 +1,316 @@
+{
+ "format": 1,
+ "plugin": "Bully.FusionRainDroplets",
+ "version": "26.12.2026",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "MAIN.DropBlur.0.full.webp": "4ae819aff662936f",
+  "MAIN.DropBlur.0.webp": "7938d23d3ebae892",
+  "MAIN.DropBlur.1.full.webp": "a59d6aa459f0f6ba",
+  "MAIN.DropBlur.1.webp": "0c67c33b803728e5",
+  "MAIN.DropBlur.2.full.webp": "effdd75134083691",
+  "MAIN.DropBlur.2.webp": "d28698b973810e5f",
+  "MAIN.Enabled.0.full.webp": "c0b8748eb3b243fd",
+  "MAIN.Enabled.0.webp": "72e02e292c873658",
+  "MAIN.Enabled.1.full.webp": "1cb7796ac702e319",
+  "MAIN.Enabled.1.webp": "2074c7895020ad02",
+  "MAIN.MaxDrops.0.full.webp": "229bb34f2c6d0171",
+  "MAIN.MaxDrops.0.webp": "16814cc6c7ef6740",
+  "MAIN.MaxDrops.1.full.webp": "f8e69a1abd85c826",
+  "MAIN.MaxDrops.1.webp": "8dda97281b186b4c",
+  "MAIN.MaxDrops.2.full.webp": "9cd7db0066580b18",
+  "MAIN.MaxDrops.2.webp": "7c0ff0bb36dd189e",
+  "MAIN.MaxDrops.3.full.webp": "322952f491cb7708",
+  "MAIN.MaxDrops.3.webp": "3ea78861138a32cd",
+  "MAIN.MaxDrops.4.full.webp": "2018a2e29a4508b7",
+  "MAIN.MaxDrops.4.webp": "ee592e6e017c8080",
+  "MAIN.MaxSize.0.full.webp": "c7ee65fb576a5049",
+  "MAIN.MaxSize.0.webp": "3158dfb94ce2a825",
+  "MAIN.MaxSize.1.full.webp": "5ff76b0c572bf2cd",
+  "MAIN.MaxSize.1.webp": "31acc1c67c3fd5b7",
+  "MAIN.MaxSize.2.full.webp": "afe6ab7f8f76e879",
+  "MAIN.MaxSize.2.webp": "ae280acf31488540",
+  "MAIN.MaxSize.3.full.webp": "eb6198b44bcd94e7",
+  "MAIN.MaxSize.3.webp": "808d6c909ff13e28",
+  "MAIN.MaxSize.4.full.webp": "fb9b84082a933fad",
+  "MAIN.MaxSize.4.webp": "111825eb3efdfd03",
+  "MAIN.MinSize.0.full.webp": "5ff76b0c572bf2cd",
+  "MAIN.MinSize.0.webp": "31acc1c67c3fd5b7",
+  "MAIN.MinSize.1.full.webp": "6f54d3138a030563",
+  "MAIN.MinSize.1.webp": "d0ad89a81b7d879e",
+  "MAIN.MinSize.2.full.webp": "110fe9ed2cc8454d",
+  "MAIN.MinSize.2.webp": "8c47ff1d8349107b",
+  "MAIN.MinSize.3.full.webp": "5fb06ee9d70059fc",
+  "MAIN.MinSize.3.webp": "f2021aa7e84fa90b",
+  "MAIN.MinSize.4.full.webp": "bd1ca54612527c9f",
+  "MAIN.MinSize.4.webp": "dedfb7c83d0e4fa3",
+  "MAIN.Refractions.0.full.webp": "24483618484ab698",
+  "MAIN.Refractions.0.webp": "b55c572801e3a30d",
+  "MAIN.Refractions.1.full.webp": "8c5ea8257ed7569a",
+  "MAIN.Refractions.1.webp": "6985aea1e8bffa4a",
+  "SNOW.Amount.0.full.webp": "896f181b9dfd8734",
+  "SNOW.Amount.0.webp": "208c64cf0f813a0e",
+  "SNOW.Amount.1.full.webp": "8eb89b26188c5ffd",
+  "SNOW.Amount.1.webp": "c52147a02a0c505d",
+  "SNOW.Amount.2.full.webp": "f44b35b0fc2ff626",
+  "SNOW.Amount.2.webp": "f590cbdab508c713",
+  "SNOW.Amount.3.full.webp": "98baac09e012b3a0",
+  "SNOW.Amount.3.webp": "e852c9f0e27917ec",
+  "SNOW.Size.0.full.webp": "9ecd5956cca48aca",
+  "SNOW.Size.0.webp": "374483790af0d7c6",
+  "SNOW.Size.1.full.webp": "8eb89b26188c5ffd",
+  "SNOW.Size.1.webp": "c52147a02a0c505d",
+  "SNOW.Size.2.full.webp": "29e947ef236550e0",
+  "SNOW.Size.2.webp": "46a9936c11559f3a"
+ },
+ "settings": {
+  "MAIN.Enabled": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.Enabled.0.webp",
+    "MAIN.Enabled.1.webp"
+   ],
+   "full": [
+    "MAIN.Enabled.0.full.webp",
+    "MAIN.Enabled.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
+  },
+  "MAIN.MinSize": {
+   "kind": "int",
+   "values": [
+    "1",
+    "3",
+    "4",
+    "52",
+    "100"
+   ],
+   "frameOfValue": {
+    "1": 0,
+    "3": 1,
+    "4": 2,
+    "52": 3,
+    "100": 4
+   },
+   "stills": [
+    "MAIN.MinSize.0.webp",
+    "MAIN.MinSize.1.webp",
+    "MAIN.MinSize.2.webp",
+    "MAIN.MinSize.3.webp",
+    "MAIN.MinSize.4.webp"
+   ],
+   "full": [
+    "MAIN.MinSize.0.full.webp",
+    "MAIN.MinSize.1.full.webp",
+    "MAIN.MinSize.2.full.webp",
+    "MAIN.MinSize.3.full.webp",
+    "MAIN.MinSize.4.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
+  },
+  "MAIN.MaxSize": {
+   "kind": "int",
+   "values": [
+    "1",
+    "10",
+    "19",
+    "59",
+    "100"
+   ],
+   "frameOfValue": {
+    "1": 0,
+    "10": 1,
+    "19": 2,
+    "59": 3,
+    "100": 4
+   },
+   "stills": [
+    "MAIN.MaxSize.0.webp",
+    "MAIN.MaxSize.1.webp",
+    "MAIN.MaxSize.2.webp",
+    "MAIN.MaxSize.3.webp",
+    "MAIN.MaxSize.4.webp"
+   ],
+   "full": [
+    "MAIN.MaxSize.0.full.webp",
+    "MAIN.MaxSize.1.full.webp",
+    "MAIN.MaxSize.2.full.webp",
+    "MAIN.MaxSize.3.full.webp",
+    "MAIN.MaxSize.4.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
+  },
+  "MAIN.MaxDrops": {
+   "kind": "int",
+   "values": [
+    "100",
+    "1500",
+    "3000",
+    "9500",
+    "16000"
+   ],
+   "frameOfValue": {
+    "100": 0,
+    "1500": 1,
+    "3000": 2,
+    "9500": 3,
+    "16000": 4
+   },
+   "stills": [
+    "MAIN.MaxDrops.0.webp",
+    "MAIN.MaxDrops.1.webp",
+    "MAIN.MaxDrops.2.webp",
+    "MAIN.MaxDrops.3.webp",
+    "MAIN.MaxDrops.4.webp"
+   ],
+   "full": [
+    "MAIN.MaxDrops.0.full.webp",
+    "MAIN.MaxDrops.1.full.webp",
+    "MAIN.MaxDrops.2.full.webp",
+    "MAIN.MaxDrops.3.full.webp",
+    "MAIN.MaxDrops.4.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
+  },
+  "MAIN.Refractions": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.Refractions.0.webp",
+    "MAIN.Refractions.1.webp"
+   ],
+   "full": [
+    "MAIN.Refractions.0.full.webp",
+    "MAIN.Refractions.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
+  },
+  "MAIN.DropBlur": {
+   "kind": "float",
+   "values": [
+    "0",
+    "0.5",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 2,
+    "0.5": 1
+   },
+   "stills": [
+    "MAIN.DropBlur.0.webp",
+    "MAIN.DropBlur.1.webp",
+    "MAIN.DropBlur.2.webp"
+   ],
+   "full": [
+    "MAIN.DropBlur.0.full.webp",
+    "MAIN.DropBlur.1.full.webp",
+    "MAIN.DropBlur.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
+  },
+  "SNOW.Size": {
+   "kind": "float",
+   "values": [
+    "0.5",
+    "1",
+    "2"
+   ],
+   "frameOfValue": {
+    "1": 1,
+    "2": 2,
+    "0.5": 0
+   },
+   "stills": [
+    "SNOW.Size.0.webp",
+    "SNOW.Size.1.webp",
+    "SNOW.Size.2.webp"
+   ],
+   "full": [
+    "SNOW.Size.0.full.webp",
+    "SNOW.Size.1.full.webp",
+    "SNOW.Size.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
+  },
+  "SNOW.Amount": {
+   "kind": "float",
+   "values": [
+    "0.5",
+    "1",
+    "2",
+    "4"
+   ],
+   "frameOfValue": {
+    "1": 1,
+    "2": 2,
+    "4": 3,
+    "0.5": 0
+   },
+   "stills": [
+    "SNOW.Amount.0.webp",
+    "SNOW.Amount.1.webp",
+    "SNOW.Amount.2.webp",
+    "SNOW.Amount.3.webp"
+   ],
+   "full": [
+    "SNOW.Amount.0.full.webp",
+    "SNOW.Amount.1.full.webp",
+    "SNOW.Amount.2.full.webp",
+    "SNOW.Amount.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
+  }
+ }
+}
