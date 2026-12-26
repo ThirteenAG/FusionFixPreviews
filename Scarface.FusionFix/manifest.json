@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "Scarface.FusionFix",
- "version": "20.11.2026.822",
+ "version": "26.12.2026",
  "resolution": [
   1920,
   1080
@@ -12,6 +12,10 @@
   "GRAPHICS.AntiAliasing.0.webp": "bc52e85033cd60b0",
   "GRAPHICS.AntiAliasing.1.full.webp": "5584f8041c4480d6",
   "GRAPHICS.AntiAliasing.1.webp": "2caec36d20654da7",
+  "GRAPHICS.CharacterHighlights.0.full.webp": "2671287ecac0f761",
+  "GRAPHICS.CharacterHighlights.0.webp": "9ce8f34193330024",
+  "GRAPHICS.CharacterHighlights.1.full.webp": "5d1839f65a1870e7",
+  "GRAPHICS.CharacterHighlights.1.webp": "eaeee71e67b3f4d0",
   "GRAPHICS.ConsoleGamma.0.full.webp": "6440e76ac5f36530",
   "GRAPHICS.ConsoleGamma.0.webp": "9e60afbee3ba54be",
   "GRAPHICS.ConsoleGamma.1.full.webp": "8cca8592b792e1c2",
@@ -207,6 +211,30 @@
     1080
    ],
    "version": "20.11.2026.822"
+  },
+  "GRAPHICS.CharacterHighlights": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "GRAPHICS.CharacterHighlights.0.webp",
+    "GRAPHICS.CharacterHighlights.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.CharacterHighlights.0.full.webp",
+    "GRAPHICS.CharacterHighlights.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
   }
  }
 }

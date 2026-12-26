@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "Mafia.FusionFix",
- "version": "25.12.2026",
+ "version": "26.12.2026",
  "resolution": [
   1600,
   600
@@ -28,6 +28,10 @@
   "GRAPHICS.DrawDistance.0.webp": "697dbaa44eb6af91",
   "GRAPHICS.DrawDistance.1.full.webp": "3115fccb69b85dcb",
   "GRAPHICS.DrawDistance.1.webp": "9927cb5b00cbfaf3",
+  "GRAPHICS.ShadowResolution.0.full.webp": "2a5a22e20e2c539f",
+  "GRAPHICS.ShadowResolution.0.webp": "0df4e6ec05090be2",
+  "GRAPHICS.ShadowResolution.1.full.webp": "d9d3db7e8a2830cd",
+  "GRAPHICS.ShadowResolution.1.webp": "e6b5906f4edcdb58",
   "GRAPHICS.Water.0.full.webp": "5bff04fbb264b0ee",
   "GRAPHICS.Water.0.webp": "11b8c82868df4809",
   "GRAPHICS.Water.1.full.webp": "8e01985ec2915859",
@@ -467,6 +471,30 @@
     1080
    ],
    "version": "25.12.2026"
+  },
+  "GRAPHICS.ShadowResolution": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "128"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "128": 1
+   },
+   "stills": [
+    "GRAPHICS.ShadowResolution.0.webp",
+    "GRAPHICS.ShadowResolution.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.ShadowResolution.0.full.webp",
+    "GRAPHICS.ShadowResolution.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
   }
  }
 }
