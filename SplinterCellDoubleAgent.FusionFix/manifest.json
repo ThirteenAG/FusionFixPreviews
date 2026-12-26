@@ -26,6 +26,10 @@
   "GRAPHICS.AnisotropicFiltering.3.webp": "87e90d9f5e976474",
   "GRAPHICS.AnisotropicFiltering.4.full.webp": "a6e89e33469f3186",
   "GRAPHICS.AnisotropicFiltering.4.webp": "7c382793ff85942e",
+  "GRAPHICS.AntiAliasing.0.full.webp": "d6930b2cc1a9f0ff",
+  "GRAPHICS.AntiAliasing.0.webp": "48821fce407287d9",
+  "GRAPHICS.AntiAliasing.1.full.webp": "ea6a69c6a5c5ff77",
+  "GRAPHICS.AntiAliasing.1.webp": "728104c2ced5965b",
   "GRAPHICS.BlurEnabled.0.full.webp": "3d6eee650912a11c",
   "GRAPHICS.BlurEnabled.0.webp": "003c433d0479736d",
   "GRAPHICS.BlurEnabled.1.full.webp": "52c59a07eaf79987",
@@ -46,6 +50,10 @@
   "GRAPHICS.ScopeVisionMode.0.webp": "3ffc214e376a3e82",
   "GRAPHICS.ScopeVisionMode.1.full.webp": "0c9fc145c7595e0f",
   "GRAPHICS.ScopeVisionMode.1.webp": "2d07f7b3b2bc119f",
+  "GRAPHICS.SoftNightVision.0.full.webp": "dc1dc987a6e2b23a",
+  "GRAPHICS.SoftNightVision.0.webp": "8112ebb2c16aaa67",
+  "GRAPHICS.SoftNightVision.1.full.webp": "5fd45dc35f142043",
+  "GRAPHICS.SoftNightVision.1.webp": "16c193a1d4bd58c1",
   "GRAPHICS.VisionTransitions.0.full.webp": "3277ecb48f5b03a0",
   "GRAPHICS.VisionTransitions.0.webp": "702f62c79073d849",
   "GRAPHICS.VisionTransitions.1.full.webp": "4d85245dc4f1d216",
@@ -423,6 +431,54 @@
     1080
    ],
    "version": "25.12.2026"
+  },
+  "GRAPHICS.AntiAliasing": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "GRAPHICS.AntiAliasing.0.webp",
+    "GRAPHICS.AntiAliasing.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.AntiAliasing.0.full.webp",
+    "GRAPHICS.AntiAliasing.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
+  },
+  "GRAPHICS.SoftNightVision": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "GRAPHICS.SoftNightVision.0.webp",
+    "GRAPHICS.SoftNightVision.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.SoftNightVision.0.full.webp",
+    "GRAPHICS.SoftNightVision.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "26.12.2026"
   }
  }
 }
