@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "NFSCarbon.FusionFix",
- "version": "25.11.2026.234",
+ "version": "27.12.2026",
  "resolution": [
   1920,
   1080
@@ -67,7 +67,11 @@
   "MAIN.HudAspectRatioConstraint.3.full.webp": "50b2a97cf434655d",
   "MAIN.HudAspectRatioConstraint.3.webp": "14c000eec389365f",
   "MAIN.HudAspectRatioConstraint.4.full.webp": "541df252c3451c15",
-  "MAIN.HudAspectRatioConstraint.4.webp": "d179e772d2fa36ec"
+  "MAIN.HudAspectRatioConstraint.4.webp": "d179e772d2fa36ec",
+  "MAIN.RaceWarsRacers.0.full.webp": "b5cdab1d75f77ae6",
+  "MAIN.RaceWarsRacers.0.webp": "6666808a7ba88f81",
+  "MAIN.RaceWarsRacers.1.full.webp": "7d784a23cf1e7713",
+  "MAIN.RaceWarsRacers.1.webp": "572ec92c6c8e452e"
  },
  "settings": {
   "MAIN.FOVFactor": {
@@ -349,6 +353,30 @@
     1080
    ],
    "version": "25.11.2026.234"
+  },
+  "MAIN.RaceWarsRacers": {
+   "kind": "choice",
+   "values": [
+    "12",
+    "20"
+   ],
+   "frameOfValue": {
+    "12": 0,
+    "20": 1
+   },
+   "stills": [
+    "MAIN.RaceWarsRacers.0.webp",
+    "MAIN.RaceWarsRacers.1.webp"
+   ],
+   "full": [
+    "MAIN.RaceWarsRacers.0.full.webp",
+    "MAIN.RaceWarsRacers.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "27.12.2026"
   }
  }
 }
