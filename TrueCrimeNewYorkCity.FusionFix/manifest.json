@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "TrueCrimeNewYorkCity.FusionFix",
- "version": "9.11.2026.2247",
+ "version": "27.12.2026",
  "resolution": [
   1920,
   1080
@@ -12,10 +12,10 @@
   "GRAPHICS.AntiAliasing.0.webp": "78699edd7e6fd911",
   "GRAPHICS.AntiAliasing.1.full.webp": "bce9b3b531c2f7da",
   "GRAPHICS.AntiAliasing.1.webp": "fcfaaceff7053e61",
-  "GRAPHICS.ConsoleGamma.0.full.webp": "557c83094ca03f43",
-  "GRAPHICS.ConsoleGamma.0.webp": "9d397c56c4e03568",
-  "GRAPHICS.ConsoleGamma.1.full.webp": "0165ab5528b1ce4e",
-  "GRAPHICS.ConsoleGamma.1.webp": "adb85264fae106be",
+  "GRAPHICS.ConsoleGamma.0.full.webp": "e5cb54b983f6aac7",
+  "GRAPHICS.ConsoleGamma.0.webp": "1ab6fe3d2f95abfe",
+  "GRAPHICS.ConsoleGamma.1.full.webp": "4ce50185299b7b76",
+  "GRAPHICS.ConsoleGamma.1.webp": "1b82415eb116633c",
   "MAIN.CutsceneBorders.0.full.webp": "4a54478fe55dd646",
   "MAIN.CutsceneBorders.0.webp": "41a63cf55d410225",
   "MAIN.CutsceneBorders.1.full.webp": "22620febdfcb5170",
@@ -44,10 +44,10 @@
   "MISC.Bloom.0.webp": "3af10d7684c5333e",
   "MISC.Bloom.1.full.webp": "125dbcb7a0c3d886",
   "MISC.Bloom.1.webp": "b142538d28b0a86e",
-  "MISC.DistantBlur.0.full.webp": "42782f017d4387c9",
-  "MISC.DistantBlur.0.webp": "638ff02c7c285573",
-  "MISC.DistantBlur.1.full.webp": "b2e615b0696b51ef",
-  "MISC.DistantBlur.1.webp": "9a8a3af6ac3abc96",
+  "MISC.DistantBlur.0.full.webp": "e5cb54b983f6aac7",
+  "MISC.DistantBlur.0.webp": "1ab6fe3d2f95abfe",
+  "MISC.DistantBlur.1.full.webp": "4d511f38df4a409c",
+  "MISC.DistantBlur.1.webp": "5efa76d7594642db",
   "MISC.HighResolutionShadows.0.full.webp": "630c26b9bc025951",
   "MISC.HighResolutionShadows.0.webp": "15d278adee2d1124",
   "MISC.HighResolutionShadows.1.full.webp": "90cde72052464885",
@@ -112,7 +112,7 @@
     1920,
     1080
    ],
-   "version": "9.11.2026.2247"
+   "version": "27.12.2026"
   },
   "MISC.HighResolutionShadows": {
    "kind": "bool",
@@ -188,7 +188,7 @@
     1920,
     1080
    ],
-   "version": "9.11.2026.2247"
+   "version": "27.12.2026"
   },
   "MISC.Bloom": {
    "kind": "bool",
