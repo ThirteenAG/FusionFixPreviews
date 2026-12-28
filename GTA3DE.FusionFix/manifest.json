@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "GTA3DE.FusionFix",
- "version": "11.11.2026.1138",
+ "version": "28.12.2026",
  "resolution": [
   1920,
   1080
@@ -14,6 +14,10 @@
   "GRAPHICS.ColourFilterStrength.3.webp": "633d7bb310547da3",
   "GRAPHICS.ColourFilterStrength.4.webp": "cb8e01b5dd7184b9",
   "GRAPHICS.ColourFilterStrength.mp4": "9332527a8296fef3",
+  "GRAPHICS.RestoreFog.0.full.webp": "1fc7cf7fd633dddc",
+  "GRAPHICS.RestoreFog.0.webp": "79a86fefe11ef547",
+  "GRAPHICS.RestoreFog.1.full.webp": "48dc85a4ef3f3707",
+  "GRAPHICS.RestoreFog.1.webp": "95f538e3922fa242",
   "GRAPHICS.RestoreWeatherColours.0.webp": "7df793bac7349b46",
   "GRAPHICS.RestoreWeatherColours.1.webp": "2a8ebb5cf375cfea",
   "GRAPHICS.VisualStyle.0.webp": "00c23f93ee823750",
@@ -457,6 +461,30 @@
     1080
    ],
    "version": "11.11.2026.1138"
+  },
+  "GRAPHICS.RestoreFog": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "GRAPHICS.RestoreFog.0.webp",
+    "GRAPHICS.RestoreFog.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.RestoreFog.0.full.webp",
+    "GRAPHICS.RestoreFog.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "28.12.2026"
   }
  }
 }
