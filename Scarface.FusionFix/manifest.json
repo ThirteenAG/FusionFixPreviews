@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "Scarface.FusionFix",
- "version": "26.12.2026",
+ "version": "28.12.2026",
  "resolution": [
   1920,
   1080
@@ -12,10 +12,10 @@
   "GRAPHICS.AntiAliasing.0.webp": "bc52e85033cd60b0",
   "GRAPHICS.AntiAliasing.1.full.webp": "5584f8041c4480d6",
   "GRAPHICS.AntiAliasing.1.webp": "2caec36d20654da7",
-  "GRAPHICS.CharacterHighlights.0.full.webp": "2671287ecac0f761",
-  "GRAPHICS.CharacterHighlights.0.webp": "9ce8f34193330024",
-  "GRAPHICS.CharacterHighlights.1.full.webp": "5d1839f65a1870e7",
-  "GRAPHICS.CharacterHighlights.1.webp": "eaeee71e67b3f4d0",
+  "GRAPHICS.CharacterHighlights.0.full.webp": "fb4f120a6f2b27d8",
+  "GRAPHICS.CharacterHighlights.0.webp": "42d6cb0cbabfd7a7",
+  "GRAPHICS.CharacterHighlights.1.full.webp": "3cfdc5041eef4e57",
+  "GRAPHICS.CharacterHighlights.1.webp": "32c76173a1974f64",
   "GRAPHICS.ConsoleGamma.0.full.webp": "6440e76ac5f36530",
   "GRAPHICS.ConsoleGamma.0.webp": "9e60afbee3ba54be",
   "GRAPHICS.ConsoleGamma.1.full.webp": "8cca8592b792e1c2",
@@ -234,7 +234,7 @@
     1920,
     1080
    ],
-   "version": "26.12.2026"
+   "version": "28.12.2026"
   }
  }
 }
