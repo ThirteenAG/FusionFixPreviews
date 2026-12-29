@@ -1,0 +1,174 @@
+{
+ "format": 1,
+ "plugin": "SilentHillShatteredMemories.PPSSPP.FusionFix",
+ "version": "29.12.2026",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "MAIN.CutsceneBorders.0.full.webp": "070b65491a03bb7f",
+  "MAIN.CutsceneBorders.0.webp": "4ffd045d968c56cb",
+  "MAIN.CutsceneBorders.1.full.webp": "a013a9ed1784ce3b",
+  "MAIN.CutsceneBorders.1.webp": "aabe0acebd4b71d1",
+  "MAIN.CutsceneBorders.2.full.webp": "0b34e004e4edc278",
+  "MAIN.CutsceneBorders.2.webp": "4f20de6da138eea4",
+  "MAIN.CutsceneBorders.3.full.webp": "c50d3af5b88f4aa1",
+  "MAIN.CutsceneBorders.3.webp": "88f92ba6097e07ba",
+  "MAIN.FOVFactor.0.full.webp": "f8b72b7d80dd83bd",
+  "MAIN.FOVFactor.0.webp": "6aa41c928a3f4564",
+  "MAIN.FOVFactor.1.full.webp": "77369d3a94c4c5c7",
+  "MAIN.FOVFactor.1.webp": "6fc49198749dc4f8",
+  "MAIN.FOVFactor.2.full.webp": "efc6c7eb17b6c1a1",
+  "MAIN.FOVFactor.2.webp": "0d1cd22799cccb28",
+  "MAIN.FOVFactor.3.full.webp": "7eff5207c0abdb96",
+  "MAIN.FOVFactor.3.webp": "dc516bc02280779a",
+  "MAIN.FOVFactor.4.full.webp": "7064705281a75262",
+  "MAIN.FOVFactor.4.webp": "3cf4bfed2e9c551c",
+  "MAIN.GamepadIcons.0.full.webp": "9e8fa8b026b06c9e",
+  "MAIN.GamepadIcons.0.webp": "ca389ab0c53492e6",
+  "MAIN.GamepadIcons.1.full.webp": "977a51e81980e1c7",
+  "MAIN.GamepadIcons.1.webp": "f6bcc4f43637d956",
+  "MAIN.GamepadIcons.2.full.webp": "b2a6a0a560c09e3c",
+  "MAIN.GamepadIcons.2.webp": "bc2425ba2331bc30",
+  "MAIN.HudScale.0.full.webp": "305caba2ac486abf",
+  "MAIN.HudScale.0.webp": "1d5dbf49424f9ca4",
+  "MAIN.HudScale.1.full.webp": "52e15a6a5b296e0a",
+  "MAIN.HudScale.1.webp": "93db90fea6f9abcf",
+  "MAIN.HudScale.2.full.webp": "8b65b6a6eab0a31e",
+  "MAIN.HudScale.2.webp": "9a4bc250b7e2daa1",
+  "MAIN.HudScale.3.full.webp": "23cdea2022dffc0f",
+  "MAIN.HudScale.3.webp": "bc27f3c89b15bccc"
+ },
+ "settings": {
+  "MAIN.FOVFactor": {
+   "kind": "float",
+   "values": [
+    "0.5",
+    "0.75",
+    "1",
+    "1.5",
+    "2"
+   ],
+   "frameOfValue": {
+    "1": 2,
+    "2": 4,
+    "0.5": 0,
+    "0.75": 1,
+    "1.5": 3
+   },
+   "stills": [
+    "MAIN.FOVFactor.0.webp",
+    "MAIN.FOVFactor.1.webp",
+    "MAIN.FOVFactor.2.webp",
+    "MAIN.FOVFactor.3.webp",
+    "MAIN.FOVFactor.4.webp"
+   ],
+   "full": [
+    "MAIN.FOVFactor.0.full.webp",
+    "MAIN.FOVFactor.1.full.webp",
+    "MAIN.FOVFactor.2.full.webp",
+    "MAIN.FOVFactor.3.full.webp",
+    "MAIN.FOVFactor.4.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "29.12.2026"
+  },
+  "MAIN.HudScale": {
+   "kind": "float",
+   "values": [
+    "0.5",
+    "0.65",
+    "0.8",
+    "1"
+   ],
+   "frameOfValue": {
+    "1": 3,
+    "0.5": 0,
+    "0.65": 1,
+    "0.8": 2
+   },
+   "stills": [
+    "MAIN.HudScale.0.webp",
+    "MAIN.HudScale.1.webp",
+    "MAIN.HudScale.2.webp",
+    "MAIN.HudScale.3.webp"
+   ],
+   "full": [
+    "MAIN.HudScale.0.full.webp",
+    "MAIN.HudScale.1.full.webp",
+    "MAIN.HudScale.2.full.webp",
+    "MAIN.HudScale.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "29.12.2026"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp",
+    "MAIN.CutsceneBorders.2.webp",
+    "MAIN.CutsceneBorders.3.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp",
+    "MAIN.CutsceneBorders.2.full.webp",
+    "MAIN.CutsceneBorders.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    810
+   ],
+   "version": "29.12.2026"
+  },
+  "MAIN.GamepadIcons": {
+   "kind": "choice",
+   "values": [
+    "1",
+    "2",
+    "3"
+   ],
+   "frameOfValue": {
+    "1": 0,
+    "2": 1,
+    "3": 2
+   },
+   "stills": [
+    "MAIN.GamepadIcons.0.webp",
+    "MAIN.GamepadIcons.1.webp",
+    "MAIN.GamepadIcons.2.webp"
+   ],
+   "full": [
+    "MAIN.GamepadIcons.0.full.webp",
+    "MAIN.GamepadIcons.1.full.webp",
+    "MAIN.GamepadIcons.2.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "29.12.2026"
+  }
+ }
+}
