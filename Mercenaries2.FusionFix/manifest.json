@@ -1,0 +1,162 @@
+{
+ "format": 1,
+ "plugin": "Mercenaries2.FusionFix",
+ "version": "29.12.2026",
+ "resolution": [
+  1600,
+  900
+ ],
+ "fps": 30,
+ "files": {
+  "GRAPHICS.SMAA.0.full.webp": "4e574837245309d4",
+  "GRAPHICS.SMAA.0.webp": "5114443e8f32a867",
+  "GRAPHICS.SMAA.1.full.webp": "3c052149267fe21c",
+  "GRAPHICS.SMAA.1.webp": "10e0cf74d16941d0",
+  "MAIN.FMVWidescreenMode.0.full.webp": "60415ca00ba895d9",
+  "MAIN.FMVWidescreenMode.0.webp": "b489a244d3273abd",
+  "MAIN.FMVWidescreenMode.1.full.webp": "39e6601d6f79d5d6",
+  "MAIN.FMVWidescreenMode.1.webp": "382da1aa6edcb043",
+  "MAIN.FOVFactor.0.full.webp": "b42f2e768722778a",
+  "MAIN.FOVFactor.0.webp": "72db6be04e28ab72",
+  "MAIN.FOVFactor.1.full.webp": "2063c94740f4dde5",
+  "MAIN.FOVFactor.1.webp": "884ad97698d26ee1",
+  "MAIN.FOVFactor.2.full.webp": "c5c1d2a2a1cd8d37",
+  "MAIN.FOVFactor.2.webp": "4142dc110c849ba9",
+  "MAIN.FOVFactor.3.full.webp": "88eaadbf0d814b50",
+  "MAIN.FOVFactor.3.webp": "6678abe1c1977c83",
+  "MAIN.FOVFactor.4.full.webp": "bf6562e56c43f48a",
+  "MAIN.FOVFactor.4.webp": "aed9d91d0c4a69d8",
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "82bf7aed44379d1b",
+  "MAIN.HudAspectRatioConstraint.0.webp": "0eb2a0c49c08f0a9",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "c960d745e67b0c49",
+  "MAIN.HudAspectRatioConstraint.1.webp": "af35795a58ca154b",
+  "MAIN.HudAspectRatioConstraint.2.full.webp": "a79bec5842028d6b",
+  "MAIN.HudAspectRatioConstraint.2.webp": "2fd4ea14cd065b7b",
+  "MAIN.HudAspectRatioConstraint.3.full.webp": "26a0347bf7e4f7e8",
+  "MAIN.HudAspectRatioConstraint.3.webp": "12fced93bfd67a5c",
+  "MAIN.HudAspectRatioConstraint.4.full.webp": "33aa2c3941576993",
+  "MAIN.HudAspectRatioConstraint.4.webp": "f054388e19b99953"
+ },
+ "settings": {
+  "MAIN.FOVFactor": {
+   "kind": "float",
+   "values": [
+    "0.5",
+    "0.75",
+    "1",
+    "1.5",
+    "2"
+   ],
+   "frameOfValue": {
+    "1": 2,
+    "2": 4,
+    "0.5": 0,
+    "0.75": 1,
+    "1.5": 3
+   },
+   "stills": [
+    "MAIN.FOVFactor.0.webp",
+    "MAIN.FOVFactor.1.webp",
+    "MAIN.FOVFactor.2.webp",
+    "MAIN.FOVFactor.3.webp",
+    "MAIN.FOVFactor.4.webp"
+   ],
+   "full": [
+    "MAIN.FOVFactor.0.full.webp",
+    "MAIN.FOVFactor.1.full.webp",
+    "MAIN.FOVFactor.2.full.webp",
+    "MAIN.FOVFactor.3.full.webp",
+    "MAIN.FOVFactor.4.full.webp"
+   ],
+   "resolution": [
+    1600,
+    900
+   ],
+   "version": "29.12.2026"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1600,
+    900
+   ],
+   "version": "29.12.2026"
+  },
+  "GRAPHICS.SMAA": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "GRAPHICS.SMAA.0.webp",
+    "GRAPHICS.SMAA.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.SMAA.0.full.webp",
+    "GRAPHICS.SMAA.1.full.webp"
+   ],
+   "resolution": [
+    1600,
+    900
+   ],
+   "version": "29.12.2026"
+  },
+  "MAIN.HudAspectRatioConstraint": {
+   "kind": "string",
+   "values": [
+    "Auto",
+    "4:3",
+    "16:9",
+    "21:9",
+    "32:9"
+   ],
+   "frameOfValue": {
+    "Auto": 0,
+    "4:3": 1,
+    "16:9": 2,
+    "21:9": 3,
+    "32:9": 4
+   },
+   "stills": [
+    "MAIN.HudAspectRatioConstraint.0.webp",
+    "MAIN.HudAspectRatioConstraint.1.webp",
+    "MAIN.HudAspectRatioConstraint.2.webp",
+    "MAIN.HudAspectRatioConstraint.3.webp",
+    "MAIN.HudAspectRatioConstraint.4.webp"
+   ],
+   "full": [
+    "MAIN.HudAspectRatioConstraint.0.full.webp",
+    "MAIN.HudAspectRatioConstraint.1.full.webp",
+    "MAIN.HudAspectRatioConstraint.2.full.webp",
+    "MAIN.HudAspectRatioConstraint.3.full.webp",
+    "MAIN.HudAspectRatioConstraint.4.full.webp"
+   ],
+   "resolution": [
+    1920,
+    810
+   ],
+   "version": "29.12.2026"
+  }
+ }
+}
