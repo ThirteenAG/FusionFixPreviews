@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "plugin": "GTALCS.PCSX2F.FusionRainDroplets",
+ "version": "30.12.2026",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "MAIN.Enabled.0.full.webp": "cae6853439221ff8",
+  "MAIN.Enabled.0.webp": "a6855179773c8a8b",
+  "MAIN.Enabled.1.full.webp": "d2982f4c538eecab",
+  "MAIN.Enabled.1.webp": "b76faba825db75c3"
+ },
+ "settings": {
+  "MAIN.Enabled": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.Enabled.0.webp",
+    "MAIN.Enabled.1.webp"
+   ],
+   "full": [
+    "MAIN.Enabled.0.full.webp",
+    "MAIN.Enabled.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "30.12.2026"
+  }
+ }
+}
