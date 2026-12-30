@@ -1,0 +1,174 @@
+{
+ "format": 1,
+ "plugin": "KnightRider.PCSX2F.FusionFix",
+ "version": "30.12.2026",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "MAIN.CutsceneBorders.0.full.webp": "560eba0bec3ee03e",
+  "MAIN.CutsceneBorders.0.webp": "a18aa67d357d4f9b",
+  "MAIN.CutsceneBorders.1.full.webp": "2b629a28a033d8ad",
+  "MAIN.CutsceneBorders.1.webp": "caac9657a0f16fd2",
+  "MAIN.CutsceneBorders.2.full.webp": "e84bf55f48d449c8",
+  "MAIN.CutsceneBorders.2.webp": "8fbda057e222af5b",
+  "MAIN.CutsceneBorders.3.full.webp": "9ab2fa643da8052c",
+  "MAIN.CutsceneBorders.3.webp": "89e1010e5ecaf7c9",
+  "MAIN.FMVWidescreenMode.0.full.webp": "094a73337fe8063d",
+  "MAIN.FMVWidescreenMode.0.webp": "44fe736604aff925",
+  "MAIN.FMVWidescreenMode.1.full.webp": "45d00f3db4c84df4",
+  "MAIN.FMVWidescreenMode.1.webp": "bc571e69f715226e",
+  "MAIN.FOVFactor.0.full.webp": "cc4ce4fda83a6a92",
+  "MAIN.FOVFactor.0.webp": "dd4a436e95323e00",
+  "MAIN.FOVFactor.1.full.webp": "2f3f58ad4708126d",
+  "MAIN.FOVFactor.1.webp": "a8f8adf98f2661d3",
+  "MAIN.FOVFactor.2.full.webp": "84332ffa8d4d5c40",
+  "MAIN.FOVFactor.2.webp": "ec7bf5b0ad1184c6",
+  "MAIN.FOVFactor.3.full.webp": "cca41ca76e45c64e",
+  "MAIN.FOVFactor.3.webp": "c7c5a537786f839c",
+  "MAIN.FOVFactor.4.full.webp": "02be301d590daacc",
+  "MAIN.FOVFactor.4.webp": "b7075e2940fc6508",
+  "MAIN.HudAspectRatioConstraint.0.full.webp": "359e037fc9169781",
+  "MAIN.HudAspectRatioConstraint.0.webp": "05782e21596762fe",
+  "MAIN.HudAspectRatioConstraint.1.full.webp": "cdc9a19a5a891b1c",
+  "MAIN.HudAspectRatioConstraint.1.webp": "b2cd5d59458233b3",
+  "MAIN.HudAspectRatioConstraint.2.full.webp": "427c1967864890f5",
+  "MAIN.HudAspectRatioConstraint.2.webp": "9fbe85c9eea81577",
+  "MAIN.HudAspectRatioConstraint.3.full.webp": "075c52be97b156c2",
+  "MAIN.HudAspectRatioConstraint.3.webp": "0c901f83c0a5535e",
+  "MAIN.HudAspectRatioConstraint.4.full.webp": "a3c5ce0827c2ff9e",
+  "MAIN.HudAspectRatioConstraint.4.webp": "a8aa8eadc316ed9a"
+ },
+ "settings": {
+  "MAIN.FOVFactor": {
+   "kind": "float",
+   "values": [
+    "0.5",
+    "0.75",
+    "1",
+    "1.5",
+    "2"
+   ],
+   "frameOfValue": {
+    "1": 2,
+    "2": 4,
+    "0.5": 0,
+    "0.75": 1,
+    "1.5": 3
+   },
+   "stills": [
+    "MAIN.FOVFactor.0.webp",
+    "MAIN.FOVFactor.1.webp",
+    "MAIN.FOVFactor.2.webp",
+    "MAIN.FOVFactor.3.webp",
+    "MAIN.FOVFactor.4.webp"
+   ],
+   "full": [
+    "MAIN.FOVFactor.0.full.webp",
+    "MAIN.FOVFactor.1.full.webp",
+    "MAIN.FOVFactor.2.full.webp",
+    "MAIN.FOVFactor.3.full.webp",
+    "MAIN.FOVFactor.4.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "30.12.2026"
+  },
+  "MAIN.HudAspectRatioConstraint": {
+   "kind": "string",
+   "values": [
+    "Auto",
+    "4:3",
+    "16:9",
+    "21:9",
+    "32:9"
+   ],
+   "frameOfValue": {
+    "Auto": 0,
+    "4:3": 1,
+    "16:9": 2,
+    "21:9": 3,
+    "32:9": 4
+   },
+   "stills": [
+    "MAIN.HudAspectRatioConstraint.0.webp",
+    "MAIN.HudAspectRatioConstraint.1.webp",
+    "MAIN.HudAspectRatioConstraint.2.webp",
+    "MAIN.HudAspectRatioConstraint.3.webp",
+    "MAIN.HudAspectRatioConstraint.4.webp"
+   ],
+   "full": [
+    "MAIN.HudAspectRatioConstraint.0.full.webp",
+    "MAIN.HudAspectRatioConstraint.1.full.webp",
+    "MAIN.HudAspectRatioConstraint.2.full.webp",
+    "MAIN.HudAspectRatioConstraint.3.full.webp",
+    "MAIN.HudAspectRatioConstraint.4.full.webp"
+   ],
+   "resolution": [
+    1920,
+    540
+   ],
+   "version": "30.12.2026"
+  },
+  "MAIN.CutsceneBorders": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+   },
+   "stills": [
+    "MAIN.CutsceneBorders.0.webp",
+    "MAIN.CutsceneBorders.1.webp",
+    "MAIN.CutsceneBorders.2.webp",
+    "MAIN.CutsceneBorders.3.webp"
+   ],
+   "full": [
+    "MAIN.CutsceneBorders.0.full.webp",
+    "MAIN.CutsceneBorders.1.full.webp",
+    "MAIN.CutsceneBorders.2.full.webp",
+    "MAIN.CutsceneBorders.3.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "30.12.2026"
+  },
+  "MAIN.FMVWidescreenMode": {
+   "kind": "choice",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.FMVWidescreenMode.0.webp",
+    "MAIN.FMVWidescreenMode.1.webp"
+   ],
+   "full": [
+    "MAIN.FMVWidescreenMode.0.full.webp",
+    "MAIN.FMVWidescreenMode.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "30.12.2026"
+  }
+ }
+}
