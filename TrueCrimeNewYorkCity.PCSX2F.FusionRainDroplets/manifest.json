@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "plugin": "TrueCrimeNewYorkCity.PCSX2F.FusionRainDroplets",
+ "version": "30.12.2026",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "files": {
+  "MAIN.Enabled.0.full.webp": "3308284db6f0b9ae",
+  "MAIN.Enabled.0.webp": "c10cb89b6d78355a",
+  "MAIN.Enabled.1.full.webp": "46f51b095ee7e374",
+  "MAIN.Enabled.1.webp": "b5612de39c984be9"
+ },
+ "settings": {
+  "MAIN.Enabled": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.Enabled.0.webp",
+    "MAIN.Enabled.1.webp"
+   ],
+   "full": [
+    "MAIN.Enabled.0.full.webp",
+    "MAIN.Enabled.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "30.12.2026"
+  }
+ }
+}
