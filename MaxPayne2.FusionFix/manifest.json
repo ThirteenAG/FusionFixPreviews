@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "MaxPayne2.FusionFix",
- "version": "18.11.2026.228",
+ "version": "01.01.2027",
  "resolution": [
   1920,
   1080
@@ -57,7 +57,11 @@
   "MAIN.HudAspectRatioConstraint.2.full.webp": "854e06d2f95e90a0",
   "MAIN.HudAspectRatioConstraint.2.webp": "cbd3a84056583cd6",
   "MAIN.HudAspectRatioConstraint.3.full.webp": "abf5808623a5b9b1",
-  "MAIN.HudAspectRatioConstraint.3.webp": "d7f9d276d1416379"
+  "MAIN.HudAspectRatioConstraint.3.webp": "d7f9d276d1416379",
+  "MAIN.ModernCamera.0.full.webp": "3161c08dcaa5d225",
+  "MAIN.ModernCamera.0.webp": "a514c1120e26d7ce",
+  "MAIN.ModernCamera.1.full.webp": "cfd6ea8468ef7ee2",
+  "MAIN.ModernCamera.1.webp": "e211aaf0c6b3fef5"
  },
  "settings": {
   "MAIN.HudAspectRatioConstraint": {
@@ -287,6 +291,30 @@
     1080
    ],
    "version": "18.11.2026.228"
+  },
+  "MAIN.ModernCamera": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "MAIN.ModernCamera.0.webp",
+    "MAIN.ModernCamera.1.webp"
+   ],
+   "full": [
+    "MAIN.ModernCamera.0.full.webp",
+    "MAIN.ModernCamera.1.full.webp"
+   ],
+   "resolution": [
+    1920,
+    1080
+   ],
+   "version": "01.01.2027"
   }
  }
 }
