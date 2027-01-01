@@ -1,7 +1,7 @@
 {
  "format": 1,
  "plugin": "NFSTheRun.FusionFix",
- "version": "27.10.2026.726",
+ "version": "01.01.2027",
  "resolution": [
   1920,
   810
@@ -12,6 +12,10 @@
   "GRAPHICS.ConsoleGamma.0.webp": "a8f0e488bba4165c",
   "GRAPHICS.ConsoleGamma.1.full.webp": "4fa207b84002ad83",
   "GRAPHICS.ConsoleGamma.1.webp": "3eacac2a178a3aed",
+  "GRAPHICS.WaterReflections.0.full.webp": "a6da61acff5e0d2b",
+  "GRAPHICS.WaterReflections.0.webp": "c5ae88e53d771560",
+  "GRAPHICS.WaterReflections.1.full.webp": "bce27047e456e50f",
+  "GRAPHICS.WaterReflections.1.webp": "127d97879ba5e3fc",
   "MAIN.CutsceneBorders.0.full.webp": "60fa26874f587999",
   "MAIN.CutsceneBorders.0.webp": "6a686b7972c78e3c",
   "MAIN.CutsceneBorders.1.full.webp": "ebfca30c15ad7991",
@@ -151,6 +155,30 @@
     1080
    ],
    "version": "5.11.2026.1227"
+  },
+  "GRAPHICS.WaterReflections": {
+   "kind": "bool",
+   "values": [
+    "0",
+    "1"
+   ],
+   "frameOfValue": {
+    "0": 0,
+    "1": 1
+   },
+   "stills": [
+    "GRAPHICS.WaterReflections.0.webp",
+    "GRAPHICS.WaterReflections.1.webp"
+   ],
+   "full": [
+    "GRAPHICS.WaterReflections.0.full.webp",
+    "GRAPHICS.WaterReflections.1.full.webp"
+   ],
+   "resolution": [
+    960,
+    540
+   ],
+   "version": "01.01.2027"
   }
  }
 }
